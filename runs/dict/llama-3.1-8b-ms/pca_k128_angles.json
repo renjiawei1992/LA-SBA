@@ -1,0 +1,8 @@
+{
+  "pca_top128": {
+    "seed0_vs_seed1": 78.73049926757812,
+    "seed0_vs_seed2": 78.53228759765625,
+    "seed1_vs_seed2": 77.73600769042969
+  },
+  "source": "runs/diagnostics/pca_topk_angles.json"
+}

@@ -1,0 +1,2892 @@
+{
+  "model": "llama-3.1-8b-ms",
+  "seed": 0,
+  "results": {
+    "gate_proj": [
+      {
+        "layer": 0,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.2023794800043106,
+        "enrichment_matched": 0.9997629997731898,
+        "enrichment_specific": 1.012305691983743,
+        "perm_mean": 0.9983947750751437,
+        "perm_std": 0.008725701545297629
+      },
+      {
+        "layer": 0,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.5530335903167725,
+        "enrichment_matched": 0.9937690587592442,
+        "enrichment_specific": 1.0082874484308262,
+        "perm_mean": 1.0003877069717602,
+        "perm_std": 0.0026109348147094914
+      },
+      {
+        "layer": 0,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.24415549635887146,
+        "enrichment_matched": 1.0127931700812445,
+        "enrichment_specific": 1.0311599369660913,
+        "perm_mean": 0.9991753671787403,
+        "perm_std": 0.006939141865631599
+      },
+      {
+        "layer": 1,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.2335011214017868,
+        "enrichment_matched": 0.9947911074044623,
+        "enrichment_specific": 1.0254047771544303,
+        "perm_mean": 0.9997448855622563,
+        "perm_std": 0.0058032258869145795
+      },
+      {
+        "layer": 1,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.3935769200325012,
+        "enrichment_matched": 0.9979339804715136,
+        "enrichment_specific": 1.0386884362128987,
+        "perm_mean": 1.0001271614692724,
+        "perm_std": 0.00455224726075744
+      },
+      {
+        "layer": 1,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.3685082793235779,
+        "enrichment_matched": 0.9935931337940216,
+        "enrichment_specific": 1.0172494119513815,
+        "perm_mean": 0.9993280604407149,
+        "perm_std": 0.003547708367717836
+      },
+      {
+        "layer": 2,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.19028779864311218,
+        "enrichment_matched": 0.9848252279233416,
+        "enrichment_specific": 1.0204554708100428,
+        "perm_mean": 1.0003232730355933,
+        "perm_std": 0.005737725284490403
+      },
+      {
+        "layer": 2,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.4506968557834625,
+        "enrichment_matched": 0.9925023232736895,
+        "enrichment_specific": 1.0079366984560234,
+        "perm_mean": 0.9998656189621137,
+        "perm_std": 0.0033635564461126453
+      },
+      {
+        "layer": 2,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.353835791349411,
+        "enrichment_matched": 1.0032812311679502,
+        "enrichment_specific": 1.0224349103047092,
+        "perm_mean": 1.0000582635855373,
+        "perm_std": 0.0038171957113281823
+      },
+      {
+        "layer": 3,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.24997325241565704,
+        "enrichment_matched": 1.004376834818066,
+        "enrichment_specific": 0.9889247686793116,
+        "perm_mean": 0.9983048469817157,
+        "perm_std": 0.0070959577822977795
+      },
+      {
+        "layer": 3,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.32579120993614197,
+        "enrichment_matched": 0.9909914673550883,
+        "enrichment_specific": 0.9722037002797572,
+        "perm_mean": 0.9992547938951687,
+        "perm_std": 0.00674031655111987
+      },
+      {
+        "layer": 3,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.42117035388946533,
+        "enrichment_matched": 0.997175589324422,
+        "enrichment_specific": 1.012850624414335,
+        "perm_mean": 1.0003634174324874,
+        "perm_std": 0.0052336056337957786
+      },
+      {
+        "layer": 4,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.44245582818984985,
+        "enrichment_matched": 0.9956124239412475,
+        "enrichment_specific": 1.0188089793696065,
+        "perm_mean": 0.999719466672103,
+        "perm_std": 0.004933819172592208
+      },
+      {
+        "layer": 4,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.2630602717399597,
+        "enrichment_matched": 0.9945232214303963,
+        "enrichment_specific": 0.9760236647006025,
+        "perm_mean": 0.9997823064940892,
+        "perm_std": 0.009543785486752943
+      },
+      {
+        "layer": 4,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.29188212752342224,
+        "enrichment_matched": 1.0027371627548003,
+        "enrichment_specific": 0.9984152034403058,
+        "perm_mean": 1.000378681386714,
+        "perm_std": 0.007996031673185747
+      },
+      {
+        "layer": 5,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.45738810300827026,
+        "enrichment_matched": 0.9971283218866427,
+        "enrichment_specific": 1.0448733746091026,
+        "perm_mean": 1.0005365749461228,
+        "perm_std": 0.005442688523926167
+      },
+      {
+        "layer": 5,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.25107234716415405,
+        "enrichment_matched": 0.9762335690114762,
+        "enrichment_specific": 0.9972621752793486,
+        "perm_mean": 0.9991844771126277,
+        "perm_std": 0.010216318706577967
+      },
+      {
+        "layer": 5,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.2900640666484833,
+        "enrichment_matched": 1.0209571469365715,
+        "enrichment_specific": 0.9950937672805253,
+        "perm_mean": 0.9979816468049405,
+        "perm_std": 0.011374731146743668
+      },
+      {
+        "layer": 6,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.497823566198349,
+        "enrichment_matched": 0.9884762666232039,
+        "enrichment_specific": 1.0263718162121633,
+        "perm_mean": 1.000898275782197,
+        "perm_std": 0.00489559371139559
+      },
+      {
+        "layer": 6,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.24821238219738007,
+        "enrichment_matched": 0.9746296113891101,
+        "enrichment_specific": 1.0055470699379467,
+        "perm_mean": 1.0006330994036843,
+        "perm_std": 0.007084101929369522
+      },
+      {
+        "layer": 6,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.2474154829978943,
+        "enrichment_matched": 1.0236503215751263,
+        "enrichment_specific": 0.9797231868387433,
+        "perm_mean": 0.9996066931522253,
+        "perm_std": 0.01076744936270961
+      },
+      {
+        "layer": 7,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.4759713411331177,
+        "enrichment_matched": 0.9883437350064274,
+        "enrichment_specific": 1.0166949454378051,
+        "perm_mean": 0.9998229501310948,
+        "perm_std": 0.0043644917028887115
+      },
+      {
+        "layer": 7,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.24719947576522827,
+        "enrichment_matched": 0.9854982437626009,
+        "enrichment_specific": 1.0276093103895627,
+        "perm_mean": 1.001334013891167,
+        "perm_std": 0.006938732932233808
+      },
+      {
+        "layer": 7,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.2751519978046417,
+        "enrichment_matched": 1.0283052764669822,
+        "enrichment_specific": 0.9776156331039705,
+        "perm_mean": 0.9993759701025746,
+        "perm_std": 0.008565979702471386
+      },
+      {
+        "layer": 8,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.47158804535865784,
+        "enrichment_matched": 0.9863855001840851,
+        "enrichment_specific": 1.0187090204683142,
+        "perm_mean": 1.000535321064513,
+        "perm_std": 0.00429337131672195
+      },
+      {
+        "layer": 8,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.2506871521472931,
+        "enrichment_matched": 0.9933253214990585,
+        "enrichment_specific": 1.0106132432839194,
+        "perm_mean": 0.9996492976098511,
+        "perm_std": 0.006274399014048232
+      },
+      {
+        "layer": 8,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.28298377990722656,
+        "enrichment_matched": 1.0499108355978262,
+        "enrichment_specific": 1.0067058334456993,
+        "perm_mean": 1.0005159671064738,
+        "perm_std": 0.008041089138445335
+      },
+      {
+        "layer": 9,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.47728779911994934,
+        "enrichment_matched": 0.9870741327443152,
+        "enrichment_specific": 1.0369107021613766,
+        "perm_mean": 0.9994739422850436,
+        "perm_std": 0.003763642773459678
+      },
+      {
+        "layer": 9,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.24654251337051392,
+        "enrichment_matched": 0.9717991398624382,
+        "enrichment_specific": 1.0139589615613014,
+        "perm_mean": 0.9990170319971224,
+        "perm_std": 0.006696634889194858
+      },
+      {
+        "layer": 9,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.27364930510520935,
+        "enrichment_matched": 1.0414219373475662,
+        "enrichment_specific": 1.0256705397176278,
+        "perm_mean": 1.0006147578568305,
+        "perm_std": 0.009424039721328704
+      },
+      {
+        "layer": 10,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.4819510579109192,
+        "enrichment_matched": 0.9845041844130717,
+        "enrichment_specific": 1.0335821154393579,
+        "perm_mean": 1.0000413958902,
+        "perm_std": 0.004474148161845632
+      },
+      {
+        "layer": 10,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.23876124620437622,
+        "enrichment_matched": 0.9881296840606055,
+        "enrichment_specific": 1.0590224751534987,
+        "perm_mean": 1.0004005643567093,
+        "perm_std": 0.009901470833609864
+      },
+      {
+        "layer": 10,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.2840367555618286,
+        "enrichment_matched": 1.0565518753851517,
+        "enrichment_specific": 1.055583725081993,
+        "perm_mean": 0.9974729495798299,
+        "perm_std": 0.009709349506218993
+      },
+      {
+        "layer": 11,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.5058706402778625,
+        "enrichment_matched": 0.9796246790522001,
+        "enrichment_specific": 1.0044262193070628,
+        "perm_mean": 1.0004452624714537,
+        "perm_std": 0.00470092845574157
+      },
+      {
+        "layer": 11,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.23313504457473755,
+        "enrichment_matched": 0.9673586104264653,
+        "enrichment_specific": 1.0239520212596431,
+        "perm_mean": 0.999955693687958,
+        "perm_std": 0.011430688157465322
+      },
+      {
+        "layer": 11,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.257045179605484,
+        "enrichment_matched": 1.059516876027665,
+        "enrichment_specific": 0.9799572932670306,
+        "perm_mean": 1.0027208391642557,
+        "perm_std": 0.011004910080445393
+      },
+      {
+        "layer": 12,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.5213632583618164,
+        "enrichment_matched": 0.9861807193396226,
+        "enrichment_specific": 1.0115390176387344,
+        "perm_mean": 0.999717229653638,
+        "perm_std": 0.003927735527878101
+      },
+      {
+        "layer": 12,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.23646046221256256,
+        "enrichment_matched": 0.9710390106786871,
+        "enrichment_specific": 1.0386768910342845,
+        "perm_mean": 1.0000055743752632,
+        "perm_std": 0.005793289596045191
+      },
+      {
+        "layer": 12,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.23630647361278534,
+        "enrichment_matched": 1.0372595241007014,
+        "enrichment_specific": 1.033474112155547,
+        "perm_mean": 0.9996649747382479,
+        "perm_std": 0.00970405879099054
+      },
+      {
+        "layer": 13,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.5977726578712463,
+        "enrichment_matched": 0.9914008356365326,
+        "enrichment_specific": 0.9936643251980365,
+        "perm_mean": 1.000467936856942,
+        "perm_std": 0.0032812963192855723
+      },
+      {
+        "layer": 13,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.195999875664711,
+        "enrichment_matched": 0.9567089606841325,
+        "enrichment_specific": 1.0142178715023535,
+        "perm_mean": 1.0004886467959309,
+        "perm_std": 0.008177400965510844
+      },
+      {
+        "layer": 13,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.20006757974624634,
+        "enrichment_matched": 1.0410776127920827,
+        "enrichment_specific": 0.9646325211145887,
+        "perm_mean": 0.9990539405670443,
+        "perm_std": 0.011112425569392913
+      },
+      {
+        "layer": 14,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.6233057975769043,
+        "enrichment_matched": 0.9992967919998323,
+        "enrichment_specific": 0.9969160433759915,
+        "perm_mean": 0.9996644185816408,
+        "perm_std": 0.002387366090725903
+      },
+      {
+        "layer": 14,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.18862797319889069,
+        "enrichment_matched": 0.9350520829112368,
+        "enrichment_specific": 1.0188338573673945,
+        "perm_mean": 1.0000726065101464,
+        "perm_std": 0.008132460706974662
+      },
+      {
+        "layer": 14,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.18453440070152283,
+        "enrichment_matched": 1.057348188831747,
+        "enrichment_specific": 0.9875802395234048,
+        "perm_mean": 1.0006834973915397,
+        "perm_std": 0.01019464074107484
+      },
+      {
+        "layer": 15,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.6691139936447144,
+        "enrichment_matched": 0.9977551708852326,
+        "enrichment_specific": 0.9840757191763096,
+        "perm_mean": 1.0001017811701602,
+        "perm_std": 0.002544029520084865
+      },
+      {
+        "layer": 15,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.1750263124704361,
+        "enrichment_matched": 0.9551493017039101,
+        "enrichment_specific": 0.998029073079427,
+        "perm_mean": 0.9999147942713289,
+        "perm_std": 0.009533845969361365
+      },
+      {
+        "layer": 15,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.1578342318534851,
+        "enrichment_matched": 1.080053244797882,
+        "enrichment_specific": 0.9294157041499139,
+        "perm_mean": 0.9994015326670643,
+        "perm_std": 0.014315351057862968
+      },
+      {
+        "layer": 16,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.6693825125694275,
+        "enrichment_matched": 1.0061090061014166,
+        "enrichment_specific": 0.9983086153719382,
+        "perm_mean": 0.9999831723936898,
+        "perm_std": 0.002850192328742349
+      },
+      {
+        "layer": 16,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.16671691834926605,
+        "enrichment_matched": 0.924943398395928,
+        "enrichment_specific": 1.0294942283896389,
+        "perm_mean": 1.0025656092499062,
+        "perm_std": 0.010204951866846636
+      },
+      {
+        "layer": 16,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.15640802681446075,
+        "enrichment_matched": 1.01276669937313,
+        "enrichment_specific": 0.9347991092101966,
+        "perm_mean": 0.9994095565396164,
+        "perm_std": 0.012789496487206087
+      },
+      {
+        "layer": 17,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.6661949157714844,
+        "enrichment_matched": 1.0012129481601844,
+        "enrichment_specific": 1.0026291936345013,
+        "perm_mean": 1.0003163897675007,
+        "perm_std": 0.0029558666031749043
+      },
+      {
+        "layer": 17,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.1678781658411026,
+        "enrichment_matched": 0.9249428845111632,
+        "enrichment_specific": 1.023176557681883,
+        "perm_mean": 1.0013868220781565,
+        "perm_std": 0.009914049283818149
+      },
+      {
+        "layer": 17,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.15821512043476105,
+        "enrichment_matched": 1.0333357478600158,
+        "enrichment_specific": 0.9600868491115596,
+        "perm_mean": 1.0003143761011355,
+        "perm_std": 0.013225932245411893
+      },
+      {
+        "layer": 18,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.614867627620697,
+        "enrichment_matched": 1.0032713760039054,
+        "enrichment_specific": 1.0005054021646453,
+        "perm_mean": 0.9995720521339435,
+        "perm_std": 0.0028477580822341393
+      },
+      {
+        "layer": 18,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.18060742318630219,
+        "enrichment_matched": 0.9367539865408206,
+        "enrichment_specific": 1.0384430825460904,
+        "perm_mean": 1.0001128193127955,
+        "perm_std": 0.007640254058888898
+      },
+      {
+        "layer": 18,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.19744372367858887,
+        "enrichment_matched": 1.0159918243561559,
+        "enrichment_specific": 0.9924962510623693,
+        "perm_mean": 1.0002087609372545,
+        "perm_std": 0.011539113972856393
+      },
+      {
+        "layer": 19,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.5864594578742981,
+        "enrichment_matched": 0.999819572848845,
+        "enrichment_specific": 0.9874917513157034,
+        "perm_mean": 1.0002058766846256,
+        "perm_std": 0.0022284437961178983
+      },
+      {
+        "layer": 19,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.19262325763702393,
+        "enrichment_matched": 0.9450537376743241,
+        "enrichment_specific": 1.0318962959066096,
+        "perm_mean": 1.0002671436933848,
+        "perm_std": 0.007560959762314234
+      },
+      {
+        "layer": 19,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.21208292245864868,
+        "enrichment_matched": 1.0117872799890808,
+        "enrichment_specific": 0.9736093071547844,
+        "perm_mean": 1.0006155069513052,
+        "perm_std": 0.012667883094241307
+      },
+      {
+        "layer": 20,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.5352526903152466,
+        "enrichment_matched": 0.9978390856124024,
+        "enrichment_specific": 0.9934554691926538,
+        "perm_mean": 1.0002776818641295,
+        "perm_std": 0.003164090030433364
+      },
+      {
+        "layer": 20,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.19946712255477905,
+        "enrichment_matched": 0.9384839740549106,
+        "enrichment_specific": 1.0080751661143708,
+        "perm_mean": 0.999548947190628,
+        "perm_std": 0.007538370151957333
+      },
+      {
+        "layer": 20,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.2483435571193695,
+        "enrichment_matched": 0.9892340191340043,
+        "enrichment_specific": 0.9783868510354014,
+        "perm_mean": 0.9983110464000147,
+        "perm_std": 0.009446164108389343
+      },
+      {
+        "layer": 21,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.5063670873641968,
+        "enrichment_matched": 0.9972906394357913,
+        "enrichment_specific": 0.9868715145265374,
+        "perm_mean": 0.9998687253612166,
+        "perm_std": 0.004359118171701462
+      },
+      {
+        "layer": 21,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.20757143199443817,
+        "enrichment_matched": 0.9449806443544826,
+        "enrichment_specific": 1.0499552642949954,
+        "perm_mean": 1.0006977172153797,
+        "perm_std": 0.007491039240934298
+      },
+      {
+        "layer": 21,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.2764374315738678,
+        "enrichment_matched": 1.0140754910550072,
+        "enrichment_specific": 1.0007826354214338,
+        "perm_mean": 1.0001066144242379,
+        "perm_std": 0.009104161716669454
+      },
+      {
+        "layer": 22,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.463449090719223,
+        "enrichment_matched": 0.9947606175401679,
+        "enrichment_specific": 0.985306658671657,
+        "perm_mean": 0.9994072440898887,
+        "perm_std": 0.0035667598200166944
+      },
+      {
+        "layer": 22,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.2230435311794281,
+        "enrichment_matched": 0.9385242333396775,
+        "enrichment_specific": 1.020236261386419,
+        "perm_mean": 0.9984276061957975,
+        "perm_std": 0.006624828607976714
+      },
+      {
+        "layer": 22,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.2961879074573517,
+        "enrichment_matched": 0.9990940803079045,
+        "enrichment_specific": 1.0105348105543661,
+        "perm_mean": 0.9988053303079044,
+        "perm_std": 0.008381506365948666
+      },
+      {
+        "layer": 23,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.4013004004955292,
+        "enrichment_matched": 0.9977527820853116,
+        "enrichment_specific": 1.0064727698077385,
+        "perm_mean": 1.0004905907627282,
+        "perm_std": 0.002964533375229919
+      },
+      {
+        "layer": 23,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.237366184592247,
+        "enrichment_matched": 0.9558656242456329,
+        "enrichment_specific": 1.0131328481676853,
+        "perm_mean": 0.9998056653483529,
+        "perm_std": 0.00541655858328607
+      },
+      {
+        "layer": 23,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.3499346077442169,
+        "enrichment_matched": 1.001329847628961,
+        "enrichment_specific": 1.0008210696934656,
+        "perm_mean": 1.0001772050381659,
+        "perm_std": 0.005584271410523408
+      },
+      {
+        "layer": 24,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.32737600803375244,
+        "enrichment_matched": 1.0071378650583422,
+        "enrichment_specific": 1.005962174972896,
+        "perm_mean": 0.9996979528599033,
+        "perm_std": 0.004691305875918982
+      },
+      {
+        "layer": 24,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.2650662064552307,
+        "enrichment_matched": 0.955251165344944,
+        "enrichment_specific": 1.0180297170556571,
+        "perm_mean": 1.0000525290526117,
+        "perm_std": 0.005039026913262525
+      },
+      {
+        "layer": 24,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.4043910801410675,
+        "enrichment_matched": 1.017436034556396,
+        "enrichment_specific": 0.9945373641563426,
+        "perm_mean": 0.999689719460227,
+        "perm_std": 0.004809863177267464
+      },
+      {
+        "layer": 25,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.2858825623989105,
+        "enrichment_matched": 1.0015670612294187,
+        "enrichment_specific": 1.007704901063459,
+        "perm_mean": 0.9997755667797398,
+        "perm_std": 0.004253208117384735
+      },
+      {
+        "layer": 25,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.2828909456729889,
+        "enrichment_matched": 0.9658310543386446,
+        "enrichment_specific": 1.0217915831583149,
+        "perm_mean": 0.9997627457802455,
+        "perm_std": 0.004782009265533096
+      },
+      {
+        "layer": 25,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.42484885454177856,
+        "enrichment_matched": 1.0075489129381203,
+        "enrichment_specific": 1.0199333307965863,
+        "perm_mean": 0.9995593975562516,
+        "perm_std": 0.004878416896190107
+      },
+      {
+        "layer": 26,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.23444393277168274,
+        "enrichment_matched": 1.0032800657357743,
+        "enrichment_specific": 1.049249816639154,
+        "perm_mean": 1.0010206378993702,
+        "perm_std": 0.008253900618987665
+      },
+      {
+        "layer": 26,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.2976275086402893,
+        "enrichment_matched": 0.9483858554939293,
+        "enrichment_specific": 1.0372288276959662,
+        "perm_mean": 0.999798326630093,
+        "perm_std": 0.0048140759933707755
+      },
+      {
+        "layer": 26,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.45475655794143677,
+        "enrichment_matched": 1.0049930653072974,
+        "enrichment_specific": 1.022151122365869,
+        "perm_mean": 0.9997086535224898,
+        "perm_std": 0.0039702310560112315
+      },
+      {
+        "layer": 27,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.19658397138118744,
+        "enrichment_matched": 1.0185138466645114,
+        "enrichment_specific": 1.0116416580008663,
+        "perm_mean": 0.999368101505325,
+        "perm_std": 0.00738494768409389
+      },
+      {
+        "layer": 27,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.2971634566783905,
+        "enrichment_matched": 0.9488051926372842,
+        "enrichment_specific": 1.0357699640292668,
+        "perm_mean": 0.9999219981577986,
+        "perm_std": 0.006456408139159812
+      },
+      {
+        "layer": 27,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.49689802527427673,
+        "enrichment_matched": 1.0062904492628946,
+        "enrichment_specific": 1.0470855053166133,
+        "perm_mean": 1.0000221527698838,
+        "perm_std": 0.003694867098132822
+      },
+      {
+        "layer": 28,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.1808626502752304,
+        "enrichment_matched": 1.0244357780899658,
+        "enrichment_specific": 1.0004834290827667,
+        "perm_mean": 1.0021977792752679,
+        "perm_std": 0.011919276216325084
+      },
+      {
+        "layer": 28,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.2819002866744995,
+        "enrichment_matched": 0.9437932063908513,
+        "enrichment_specific": 1.0823245188182369,
+        "perm_mean": 1.0015329227509873,
+        "perm_std": 0.006514525824332074
+      },
+      {
+        "layer": 28,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.5224748253822327,
+        "enrichment_matched": 0.9956399171447144,
+        "enrichment_specific": 0.9847947975914182,
+        "perm_mean": 0.9995036938804333,
+        "perm_std": 0.003819911527698937
+      },
+      {
+        "layer": 29,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.18401330709457397,
+        "enrichment_matched": 1.0973439145207207,
+        "enrichment_specific": 1.1917773556676037,
+        "perm_mean": 1.005017680264947,
+        "perm_std": 0.04934067093662281
+      },
+      {
+        "layer": 29,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.2783131003379822,
+        "enrichment_matched": 0.9324366923218771,
+        "enrichment_specific": 1.088382236794614,
+        "perm_mean": 0.9984381092104517,
+        "perm_std": 0.013378054256756056
+      },
+      {
+        "layer": 29,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.5230250954627991,
+        "enrichment_matched": 0.9797579731549312,
+        "enrichment_specific": 1.0790311635122471,
+        "perm_mean": 1.0004485540864796,
+        "perm_std": 0.006635556193351626
+      },
+      {
+        "layer": 30,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.20328499376773834,
+        "enrichment_matched": 1.022559182685718,
+        "enrichment_specific": 1.0297548514862274,
+        "perm_mean": 0.9997732362981427,
+        "perm_std": 0.015110948037518595
+      },
+      {
+        "layer": 30,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.2554243803024292,
+        "enrichment_matched": 0.9124754338439135,
+        "enrichment_specific": 1.0749102051121753,
+        "perm_mean": 0.999217844434786,
+        "perm_std": 0.01047979915949749
+      },
+      {
+        "layer": 30,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.5109690427780151,
+        "enrichment_matched": 0.980229117792804,
+        "enrichment_specific": 1.0368499223823493,
+        "perm_mean": 0.9998179355510567,
+        "perm_std": 0.004840859040196355
+      },
+      {
+        "layer": 31,
+        "lang": "en",
+        "module": "gate_proj",
+        "frac_matched": 0.21305105090141296,
+        "enrichment_matched": 0.9383409725722446,
+        "enrichment_specific": 0.9537299247965154,
+        "perm_mean": 0.9989629943191365,
+        "perm_std": 0.01757906794614577
+      },
+      {
+        "layer": 31,
+        "lang": "hi",
+        "module": "gate_proj",
+        "frac_matched": 0.31396088004112244,
+        "enrichment_matched": 0.9133407419378107,
+        "enrichment_specific": 1.1466485187099569,
+        "perm_mean": 1.0013753414154052,
+        "perm_std": 0.0076710821507066365
+      },
+      {
+        "layer": 31,
+        "lang": "sw",
+        "module": "gate_proj",
+        "frac_matched": 0.42898422479629517,
+        "enrichment_matched": 0.9994990812091155,
+        "enrichment_specific": 0.9506482559267946,
+        "perm_mean": 0.9997444751726481,
+        "perm_std": 0.00543415086472561
+      }
+    ],
+    "up_proj": [
+      {
+        "layer": 0,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.20135825872421265,
+        "enrichment_matched": 0.9947181244211967,
+        "enrichment_specific": 0.9768835942948048,
+        "perm_mean": 1.000115653734056,
+        "perm_std": 0.007506147629154645
+      },
+      {
+        "layer": 0,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.5529572367668152,
+        "enrichment_matched": 0.9936318558898298,
+        "enrichment_specific": 0.9927760912949736,
+        "perm_mean": 1.000020724105548,
+        "perm_std": 0.0029775180047826263
+      },
+      {
+        "layer": 0,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.24750718474388123,
+        "enrichment_matched": 1.0266964700486925,
+        "enrichment_specific": 0.9779603497918846,
+        "perm_mean": 0.9999010210567049,
+        "perm_std": 0.005713323899956723
+      },
+      {
+        "layer": 1,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.23581404983997345,
+        "enrichment_matched": 1.0046449386347278,
+        "enrichment_specific": 0.9904778559005077,
+        "perm_mean": 1.0002524113874731,
+        "perm_std": 0.004844532748728139
+      },
+      {
+        "layer": 1,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.39715009927749634,
+        "enrichment_matched": 1.006993955295753,
+        "enrichment_specific": 1.0168645478358993,
+        "perm_mean": 1.0000784528453652,
+        "perm_std": 0.0037189306712398433
+      },
+      {
+        "layer": 1,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.3750551640987396,
+        "enrichment_matched": 1.0112452195823831,
+        "enrichment_specific": 0.9688118012879184,
+        "perm_mean": 1.0005552057191265,
+        "perm_std": 0.0041557426765211096
+      },
+      {
+        "layer": 2,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.192025288939476,
+        "enrichment_matched": 0.9938175242730426,
+        "enrichment_specific": 0.9970683652486761,
+        "perm_mean": 0.999671148968087,
+        "perm_std": 0.006264539923062714
+      },
+      {
+        "layer": 2,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.4519398510456085,
+        "enrichment_matched": 0.9952395859585014,
+        "enrichment_specific": 0.9729192778987699,
+        "perm_mean": 0.9993911861296624,
+        "perm_std": 0.003168187065562524
+      },
+      {
+        "layer": 2,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.3567765951156616,
+        "enrichment_matched": 1.011619712733015,
+        "enrichment_specific": 0.9683043348240553,
+        "perm_mean": 1.0000199094603333,
+        "perm_std": 0.003950557412399742
+      },
+      {
+        "layer": 3,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.2510024607181549,
+        "enrichment_matched": 1.0085121291635282,
+        "enrichment_specific": 0.9741123045172485,
+        "perm_mean": 0.9991718386320789,
+        "perm_std": 0.005289642381660121
+      },
+      {
+        "layer": 3,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.3215937912464142,
+        "enrichment_matched": 0.9782237622127293,
+        "enrichment_specific": 0.9560052932888228,
+        "perm_mean": 1.000337400867406,
+        "perm_std": 0.004630112165721853
+      },
+      {
+        "layer": 3,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.425502210855484,
+        "enrichment_matched": 1.0074318240832731,
+        "enrichment_specific": 0.9147266616714882,
+        "perm_mean": 0.9998269402829209,
+        "perm_std": 0.002984092528217206
+      },
+      {
+        "layer": 4,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.444974422454834,
+        "enrichment_matched": 1.0012797551895307,
+        "enrichment_specific": 0.9838563607826393,
+        "perm_mean": 1.0002967733162536,
+        "perm_std": 0.0033370471321310796
+      },
+      {
+        "layer": 4,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.2677612900733948,
+        "enrichment_matched": 1.0122958477036361,
+        "enrichment_specific": 0.9824499345723555,
+        "perm_mean": 1.000354770064857,
+        "perm_std": 0.00507981843083975
+      },
+      {
+        "layer": 4,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.2958201766014099,
+        "enrichment_matched": 1.016266008089579,
+        "enrichment_specific": 0.9627445492285565,
+        "perm_mean": 0.999787948392662,
+        "perm_std": 0.00560806095027849
+      },
+      {
+        "layer": 5,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.45899519324302673,
+        "enrichment_matched": 1.0006318568023163,
+        "enrichment_specific": 0.9671199484682814,
+        "perm_mean": 0.9998201743355634,
+        "perm_std": 0.0031246092065254395
+      },
+      {
+        "layer": 5,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.2593819200992584,
+        "enrichment_matched": 1.0085433161223132,
+        "enrichment_specific": 0.9602931726261495,
+        "perm_mean": 0.9999719541222223,
+        "perm_std": 0.005898685225345001
+      },
+      {
+        "layer": 5,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.28820106387138367,
+        "enrichment_matched": 1.0143998162681453,
+        "enrichment_specific": 0.9718306792829825,
+        "perm_mean": 0.9998664618814546,
+        "perm_std": 0.005355847915041365
+      },
+      {
+        "layer": 6,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.5015891194343567,
+        "enrichment_matched": 0.9959531324391881,
+        "enrichment_specific": 0.9767420727505012,
+        "perm_mean": 0.9999533867241606,
+        "perm_std": 0.0029491436983049733
+      },
+      {
+        "layer": 6,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.2583727240562439,
+        "enrichment_matched": 1.0145251635361032,
+        "enrichment_specific": 0.9391960346216603,
+        "perm_mean": 0.9998030448501909,
+        "perm_std": 0.004449082933122435
+      },
+      {
+        "layer": 6,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.24724234640598297,
+        "enrichment_matched": 1.022933990786774,
+        "enrichment_specific": 0.9604062408915457,
+        "perm_mean": 0.9996210882013494,
+        "perm_std": 0.004904649111051667
+      },
+      {
+        "layer": 7,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.4787759482860565,
+        "enrichment_matched": 0.9941674383877326,
+        "enrichment_specific": 0.9455526609966113,
+        "perm_mean": 0.9998828004768522,
+        "perm_std": 0.003246263071644312
+      },
+      {
+        "layer": 7,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.2531852126121521,
+        "enrichment_matched": 1.0093612925494475,
+        "enrichment_specific": 0.9360976066216931,
+        "perm_mean": 0.9992571155009199,
+        "perm_std": 0.004997213854809986
+      },
+      {
+        "layer": 7,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.2763351500034332,
+        "enrichment_matched": 1.0327269839544366,
+        "enrichment_specific": 0.9533349307178619,
+        "perm_mean": 0.9999144405170078,
+        "perm_std": 0.005083009533513957
+      },
+      {
+        "layer": 8,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.4768179655075073,
+        "enrichment_matched": 0.9973245336322768,
+        "enrichment_specific": 0.9328673401304535,
+        "perm_mean": 1.0001955450996909,
+        "perm_std": 0.0029959512586496713
+      },
+      {
+        "layer": 8,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.256801575422287,
+        "enrichment_matched": 1.0175531744759276,
+        "enrichment_specific": 0.9421244877984167,
+        "perm_mean": 1.0001191921455546,
+        "perm_std": 0.004139151164957922
+      },
+      {
+        "layer": 8,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.27308884263038635,
+        "enrichment_matched": 1.0131991842518682,
+        "enrichment_specific": 0.9739059810026587,
+        "perm_mean": 0.9997511833301489,
+        "perm_std": 0.0041349265256827835
+      },
+      {
+        "layer": 9,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.48355424404144287,
+        "enrichment_matched": 1.0000337049304855,
+        "enrichment_specific": 0.9421047492672376,
+        "perm_mean": 1.0000194218938778,
+        "perm_std": 0.002665914736390173
+      },
+      {
+        "layer": 9,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.2553017735481262,
+        "enrichment_matched": 1.0063256050552483,
+        "enrichment_specific": 0.9428346280107271,
+        "perm_mean": 1.0004662485151525,
+        "perm_std": 0.004242094662355292
+      },
+      {
+        "layer": 9,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.27044177055358887,
+        "enrichment_matched": 1.0292150843260552,
+        "enrichment_specific": 1.0012924109210197,
+        "perm_mean": 1.0002504769718423,
+        "perm_std": 0.005270966964075168
+      },
+      {
+        "layer": 10,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.48872771859169006,
+        "enrichment_matched": 0.9983471891892945,
+        "enrichment_specific": 0.9512909127079792,
+        "perm_mean": 0.9995679825016086,
+        "perm_std": 0.002545205524427116
+      },
+      {
+        "layer": 10,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.24395319819450378,
+        "enrichment_matched": 1.0096169310959602,
+        "enrichment_specific": 0.9382934251090971,
+        "perm_mean": 0.9997265010067278,
+        "perm_std": 0.004908632189613503
+      },
+      {
+        "layer": 10,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.27636978030204773,
+        "enrichment_matched": 1.0280324780514158,
+        "enrichment_specific": 0.9794533275992634,
+        "perm_mean": 0.9998366603247538,
+        "perm_std": 0.004658485676622088
+      },
+      {
+        "layer": 11,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.5140029191970825,
+        "enrichment_matched": 0.9953729365945393,
+        "enrichment_specific": 0.9474723635025769,
+        "perm_mean": 1.000177395387902,
+        "perm_std": 0.002925747373717746
+      },
+      {
+        "layer": 11,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.24773508310317993,
+        "enrichment_matched": 1.0279392623349313,
+        "enrichment_specific": 0.9468676195982609,
+        "perm_mean": 0.9999159548548299,
+        "perm_std": 0.004704140738952469
+      },
+      {
+        "layer": 11,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.2487744390964508,
+        "enrichment_matched": 1.0254256351025643,
+        "enrichment_specific": 0.9940872511604341,
+        "perm_mean": 0.9990550025733743,
+        "perm_std": 0.005244330942638791
+      },
+      {
+        "layer": 12,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.527334988117218,
+        "enrichment_matched": 0.9974764994918112,
+        "enrichment_specific": 0.9574857576122843,
+        "perm_mean": 1.0001157517765988,
+        "perm_std": 0.002597357092796446
+      },
+      {
+        "layer": 12,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.24493226408958435,
+        "enrichment_matched": 1.005828971065105,
+        "enrichment_specific": 0.9388052117043126,
+        "perm_mean": 1.0003692640939983,
+        "perm_std": 0.004823207917751364
+      },
+      {
+        "layer": 12,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.23637926578521729,
+        "enrichment_matched": 1.0375790429567897,
+        "enrichment_specific": 0.9882482212125174,
+        "perm_mean": 1.0003740220732726,
+        "perm_std": 0.004690171626764065
+      },
+      {
+        "layer": 13,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.5981199741363525,
+        "enrichment_matched": 0.9919768566888882,
+        "enrichment_specific": 0.9324873175414868,
+        "perm_mean": 0.9999114878670806,
+        "perm_std": 0.0018944386835391543
+      },
+      {
+        "layer": 13,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.2068617194890976,
+        "enrichment_matched": 1.0097274806250267,
+        "enrichment_specific": 0.9294273982985748,
+        "perm_mean": 0.9997392263078023,
+        "perm_std": 0.005345288615080642
+      },
+      {
+        "layer": 13,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.19912445545196533,
+        "enrichment_matched": 1.0361699431431488,
+        "enrichment_specific": 0.9794293434217551,
+        "perm_mean": 0.9995847159107021,
+        "perm_std": 0.005002262537644001
+      },
+      {
+        "layer": 14,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.621607780456543,
+        "enrichment_matched": 0.9965744957084546,
+        "enrichment_specific": 0.9492511403444256,
+        "perm_mean": 1.0001629175891336,
+        "perm_std": 0.001956950427997337
+      },
+      {
+        "layer": 14,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.2016448676586151,
+        "enrichment_matched": 0.9995784311043935,
+        "enrichment_specific": 0.9378111345831154,
+        "perm_mean": 0.9999869475094278,
+        "perm_std": 0.004482790809833438
+      },
+      {
+        "layer": 14,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.17933526635169983,
+        "enrichment_matched": 1.027558104883281,
+        "enrichment_specific": 0.9789532351527087,
+        "perm_mean": 1.0009145927886596,
+        "perm_std": 0.005512160261365694
+      },
+      {
+        "layer": 15,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.6699087619781494,
+        "enrichment_matched": 0.9989402966214636,
+        "enrichment_specific": 0.9566141338694212,
+        "perm_mean": 1.0003668212890624,
+        "perm_std": 0.0016245058506236941
+      },
+      {
+        "layer": 15,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.18589302897453308,
+        "enrichment_matched": 1.0144508806162567,
+        "enrichment_specific": 0.9251586616122407,
+        "perm_mean": 0.999428991717806,
+        "perm_std": 0.005553907126914262
+      },
+      {
+        "layer": 15,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.15230388939380646,
+        "enrichment_matched": 1.042209335727737,
+        "enrichment_specific": 0.9502756818401598,
+        "perm_mean": 0.9993399164386468,
+        "perm_std": 0.006729877670542729
+      },
+      {
+        "layer": 16,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.6637766361236572,
+        "enrichment_matched": 0.9976831469352851,
+        "enrichment_specific": 0.9602475877918791,
+        "perm_mean": 1.0001239754694218,
+        "perm_std": 0.0018595158954664668
+      },
+      {
+        "layer": 16,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.18473730981349945,
+        "enrichment_matched": 1.0249203070767523,
+        "enrichment_specific": 0.9307670114429426,
+        "perm_mean": 1.000579810245856,
+        "perm_std": 0.005318869749556635
+      },
+      {
+        "layer": 16,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.1613009124994278,
+        "enrichment_matched": 1.044448907674705,
+        "enrichment_specific": 0.9503713950951229,
+        "perm_mean": 1.0011315966212435,
+        "perm_std": 0.008268982084135275
+      },
+      {
+        "layer": 17,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.6636642813682556,
+        "enrichment_matched": 0.9974097009849368,
+        "enrichment_specific": 0.9710101522661153,
+        "perm_mean": 0.9998697203022214,
+        "perm_std": 0.0020450286210865758
+      },
+      {
+        "layer": 17,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.1863330453634262,
+        "enrichment_matched": 1.0266220362529124,
+        "enrichment_specific": 0.9268947585357282,
+        "perm_mean": 0.9995892966150961,
+        "perm_std": 0.005568641564302479
+      },
+      {
+        "layer": 17,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.16262149810791016,
+        "enrichment_matched": 1.062114713838269,
+        "enrichment_specific": 0.9436374275920447,
+        "perm_mean": 1.000568727671421,
+        "perm_std": 0.008185775803895996
+      },
+      {
+        "layer": 18,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.6112910509109497,
+        "enrichment_matched": 0.9974355230889341,
+        "enrichment_specific": 0.9950844566526107,
+        "perm_mean": 1.0003142903460585,
+        "perm_std": 0.0017026000064945329
+      },
+      {
+        "layer": 18,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.1951909214258194,
+        "enrichment_matched": 1.0123940121420214,
+        "enrichment_specific": 0.9363093675429851,
+        "perm_mean": 1.0004907790762296,
+        "perm_std": 0.005509821658044486
+      },
+      {
+        "layer": 18,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.2051810473203659,
+        "enrichment_matched": 1.0558059922414809,
+        "enrichment_specific": 0.9433483512165489,
+        "perm_mean": 1.0001046599575025,
+        "perm_std": 0.00630574623468905
+      },
+      {
+        "layer": 19,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.5870072841644287,
+        "enrichment_matched": 1.0007535290499763,
+        "enrichment_specific": 0.987771144638168,
+        "perm_mean": 0.9998765105420905,
+        "perm_std": 0.0021707941392498193
+      },
+      {
+        "layer": 19,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.20980191230773926,
+        "enrichment_matched": 1.0293361447103866,
+        "enrichment_specific": 0.9478971515905574,
+        "perm_mean": 0.9994937112900917,
+        "perm_std": 0.005935729285081007
+      },
+      {
+        "layer": 19,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.2209128588438034,
+        "enrichment_matched": 1.0539123941380253,
+        "enrichment_specific": 0.9512677478657274,
+        "perm_mean": 1.0003319299986675,
+        "perm_std": 0.004585282414381636
+      },
+      {
+        "layer": 20,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.5356670022010803,
+        "enrichment_matched": 0.9986114621007395,
+        "enrichment_specific": 0.9817978181932095,
+        "perm_mean": 0.9998372561451052,
+        "perm_std": 0.0025159928374895624
+      },
+      {
+        "layer": 20,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.21985968947410583,
+        "enrichment_matched": 1.0344300978998298,
+        "enrichment_specific": 0.9470851158663485,
+        "perm_mean": 0.9999995537042071,
+        "perm_std": 0.005102751015620393
+      },
+      {
+        "layer": 20,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.2659488022327423,
+        "enrichment_matched": 1.0593614973071948,
+        "enrichment_specific": 0.939205345249575,
+        "perm_mean": 1.0010568130463486,
+        "perm_std": 0.004686256078727525
+      },
+      {
+        "layer": 21,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.5058935880661011,
+        "enrichment_matched": 0.9963580819502164,
+        "enrichment_specific": 0.9760700688701295,
+        "perm_mean": 1.0004157365352706,
+        "perm_std": 0.0026314149499629615
+      },
+      {
+        "layer": 21,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.22189640998840332,
+        "enrichment_matched": 1.0101959141294856,
+        "enrichment_specific": 0.9447946269143076,
+        "perm_mean": 0.999289502422179,
+        "perm_std": 0.0049589155363463835
+      },
+      {
+        "layer": 21,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.2895207405090332,
+        "enrichment_matched": 1.0620699426656857,
+        "enrichment_specific": 0.9376032468830359,
+        "perm_mean": 0.9996389155158488,
+        "perm_std": 0.005338220608069349
+      },
+      {
+        "layer": 22,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.46665239334106445,
+        "enrichment_matched": 1.0016362795235065,
+        "enrichment_specific": 0.9911596173189341,
+        "perm_mean": 1.0001090439352236,
+        "perm_std": 0.0023410017628163536
+      },
+      {
+        "layer": 22,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.240488201379776,
+        "enrichment_matched": 1.0119280466628908,
+        "enrichment_specific": 0.9857143896892978,
+        "perm_mean": 0.9999493126943381,
+        "perm_std": 0.00464376559864873
+      },
+      {
+        "layer": 22,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.3090462386608124,
+        "enrichment_matched": 1.0424675005744486,
+        "enrichment_specific": 0.9781616828099121,
+        "perm_mean": 0.9993589377010569,
+        "perm_std": 0.0035511007505936074
+      },
+      {
+        "layer": 23,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.4020054340362549,
+        "enrichment_matched": 0.999505706268427,
+        "enrichment_specific": 0.9989876208445018,
+        "perm_mean": 0.9999516893930002,
+        "perm_std": 0.0028846937470955536
+      },
+      {
+        "layer": 23,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.24755282700061798,
+        "enrichment_matched": 0.9968868898541741,
+        "enrichment_specific": 0.9707800680290871,
+        "perm_mean": 1.0001746445559383,
+        "perm_std": 0.00458995959486385
+      },
+      {
+        "layer": 23,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.3640831410884857,
+        "enrichment_matched": 1.0418155510268525,
+        "enrichment_specific": 0.9396274518767161,
+        "perm_mean": 0.9995679734281439,
+        "perm_std": 0.0038002777115265203
+      },
+      {
+        "layer": 24,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.32254981994628906,
+        "enrichment_matched": 0.9922906048819743,
+        "enrichment_specific": 1.0008130253109473,
+        "perm_mean": 0.9995042829390759,
+        "perm_std": 0.00410129549625332
+      },
+      {
+        "layer": 24,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.27565324306488037,
+        "enrichment_matched": 0.9934049503715748,
+        "enrichment_specific": 0.9702057140142848,
+        "perm_mean": 1.000658967184505,
+        "perm_std": 0.004742907927942127
+      },
+      {
+        "layer": 24,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.41501232981681824,
+        "enrichment_matched": 1.044158785583346,
+        "enrichment_specific": 0.9452656702017684,
+        "perm_mean": 1.0003556430076206,
+        "perm_std": 0.0035973866978792047
+      },
+      {
+        "layer": 25,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.2837695777416229,
+        "enrichment_matched": 0.9941643857536429,
+        "enrichment_specific": 0.9959476635878388,
+        "perm_mean": 0.9994963982098264,
+        "perm_std": 0.0036694841500551547
+      },
+      {
+        "layer": 25,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.2880699336528778,
+        "enrichment_matched": 0.9835128766010136,
+        "enrichment_specific": 0.9872186892202209,
+        "perm_mean": 1.0003209170082348,
+        "perm_std": 0.004599358621767852
+      },
+      {
+        "layer": 25,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.4411926567554474,
+        "enrichment_matched": 1.0463090036800817,
+        "enrichment_specific": 0.9516666896506167,
+        "perm_mean": 0.9997004848887252,
+        "perm_std": 0.00379407389319524
+      },
+      {
+        "layer": 26,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.23407068848609924,
+        "enrichment_matched": 1.0016828030258862,
+        "enrichment_specific": 0.9840211216542178,
+        "perm_mean": 1.000359237352058,
+        "perm_std": 0.004858441845806287
+      },
+      {
+        "layer": 26,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.3056281805038452,
+        "enrichment_matched": 0.9738798834636865,
+        "enrichment_specific": 0.983089984377724,
+        "perm_mean": 1.0001838775315957,
+        "perm_std": 0.00451849414852914
+      },
+      {
+        "layer": 26,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.4690200388431549,
+        "enrichment_matched": 1.0365147644297008,
+        "enrichment_specific": 0.9671233002943307,
+        "perm_mean": 0.9995606631682837,
+        "perm_std": 0.0033275445267762814
+      },
+      {
+        "layer": 27,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.19255055487155914,
+        "enrichment_matched": 0.99761646354849,
+        "enrichment_specific": 0.9921551096555744,
+        "perm_mean": 0.9996264865711185,
+        "perm_std": 0.00601034723423509
+      },
+      {
+        "layer": 27,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.3035888373851776,
+        "enrichment_matched": 0.9693206175398454,
+        "enrichment_specific": 0.9949054691415784,
+        "perm_mean": 1.0002001248977763,
+        "perm_std": 0.004233871115568653
+      },
+      {
+        "layer": 27,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.5047220587730408,
+        "enrichment_matched": 1.0221352499746168,
+        "enrichment_specific": 0.960214963351666,
+        "perm_mean": 0.9997070788434543,
+        "perm_std": 0.003375392600959895
+      },
+      {
+        "layer": 28,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.18354415893554688,
+        "enrichment_matched": 1.0396242838798895,
+        "enrichment_specific": 0.9547645962554208,
+        "perm_mean": 1.001028662794242,
+        "perm_std": 0.01096039350727689
+      },
+      {
+        "layer": 28,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.2840100824832916,
+        "enrichment_matched": 0.9508567357497593,
+        "enrichment_specific": 0.9835418850141922,
+        "perm_mean": 1.0000995330596738,
+        "perm_std": 0.005929176679119721
+      },
+      {
+        "layer": 28,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.5318673253059387,
+        "enrichment_matched": 1.0135384787433122,
+        "enrichment_specific": 0.958131021369285,
+        "perm_mean": 1.0002753651821912,
+        "perm_std": 0.003028524688268461
+      },
+      {
+        "layer": 29,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.16727787256240845,
+        "enrichment_matched": 0.9975439189079398,
+        "enrichment_specific": 0.9685438786590448,
+        "perm_mean": 1.0003277995384077,
+        "perm_std": 0.011915829222874048
+      },
+      {
+        "layer": 29,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.280911922454834,
+        "enrichment_matched": 0.9411435663268286,
+        "enrichment_specific": 1.0288684797087473,
+        "perm_mean": 1.000851299787799,
+        "perm_std": 0.006175959688362946
+      },
+      {
+        "layer": 29,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.5294032096862793,
+        "enrichment_matched": 0.9917057904171567,
+        "enrichment_specific": 0.9718995034445279,
+        "perm_mean": 1.0004476508012585,
+        "perm_std": 0.005528682321865609
+      },
+      {
+        "layer": 30,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.19587190449237823,
+        "enrichment_matched": 0.9852700430886787,
+        "enrichment_specific": 0.9575189779326839,
+        "perm_mean": 1.001865432685718,
+        "perm_std": 0.011707856529307925
+      },
+      {
+        "layer": 30,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.2612491250038147,
+        "enrichment_matched": 0.9332836920146242,
+        "enrichment_specific": 1.1118296007398447,
+        "perm_mean": 0.9985233741682304,
+        "perm_std": 0.009090076405583286
+      },
+      {
+        "layer": 30,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.5139367580413818,
+        "enrichment_matched": 0.9859223020582429,
+        "enrichment_specific": 0.9596340546548117,
+        "perm_mean": 1.0007101486575631,
+        "perm_std": 0.005696777994085548
+      },
+      {
+        "layer": 31,
+        "lang": "en",
+        "module": "up_proj",
+        "frac_matched": 0.201337531208992,
+        "enrichment_matched": 0.8867511051957325,
+        "enrichment_specific": 0.9093469808623714,
+        "perm_mean": 1.0003303393292173,
+        "perm_std": 0.007554421287768304
+      },
+      {
+        "layer": 31,
+        "lang": "hi",
+        "module": "up_proj",
+        "frac_matched": 0.2906948924064636,
+        "enrichment_matched": 0.8456578688188032,
+        "enrichment_specific": 1.3379997987627483,
+        "perm_mean": 1.0003087520599365,
+        "perm_std": 0.004686258108942775
+      },
+      {
+        "layer": 31,
+        "lang": "sw",
+        "module": "up_proj",
+        "frac_matched": 0.4308537542819977,
+        "enrichment_matched": 1.0038549360290459,
+        "enrichment_specific": 0.8900206498022358,
+        "perm_mean": 1.0001384734239458,
+        "perm_std": 0.004052741203141602
+      }
+    ],
+    "down_proj": [
+      {
+        "layer": 0,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.2055833637714386,
+        "enrichment_matched": 1.0155903180659351,
+        "enrichment_specific": 1.1806013248289313,
+        "perm_mean": 0.9992821602062224,
+        "perm_std": 0.021193392075615256
+      },
+      {
+        "layer": 0,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.5586844086647034,
+        "enrichment_matched": 1.0039232492626207,
+        "enrichment_specific": 1.0669204201159617,
+        "perm_mean": 0.9998036575986794,
+        "perm_std": 0.0057297140194619125
+      },
+      {
+        "layer": 0,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.24695029854774475,
+        "enrichment_matched": 1.0243864236054596,
+        "enrichment_specific": 1.0357729434301997,
+        "perm_mean": 0.9997107185257806,
+        "perm_std": 0.017341728022613107
+      },
+      {
+        "layer": 1,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.23676995933055878,
+        "enrichment_matched": 1.0087174255461784,
+        "enrichment_specific": 1.0043360179438252,
+        "perm_mean": 1.0006105566152312,
+        "perm_std": 0.01178360845957262
+      },
+      {
+        "layer": 1,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.40025660395622253,
+        "enrichment_matched": 1.0148706533987277,
+        "enrichment_specific": 1.0584677106998288,
+        "perm_mean": 1.0007237629575025,
+        "perm_std": 0.01061566400988698
+      },
+      {
+        "layer": 1,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.3674318790435791,
+        "enrichment_matched": 0.9906908816943295,
+        "enrichment_specific": 1.033400669922556,
+        "perm_mean": 0.9989564881209081,
+        "perm_std": 0.012089822343289822
+      },
+      {
+        "layer": 2,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.19367580115795135,
+        "enrichment_matched": 1.0023596698196355,
+        "enrichment_specific": 1.005114982317681,
+        "perm_mean": 0.9998457823384972,
+        "perm_std": 0.01004515348328438
+      },
+      {
+        "layer": 2,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.45424866676330566,
+        "enrichment_matched": 1.0003239457325268,
+        "enrichment_specific": 0.9965432458342868,
+        "perm_mean": 0.9996895732264365,
+        "perm_std": 0.00462370611381855
+      },
+      {
+        "layer": 2,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.357873797416687,
+        "enrichment_matched": 1.0147307673587074,
+        "enrichment_specific": 0.9884359234712778,
+        "perm_mean": 1.000855827090106,
+        "perm_std": 0.0049458638368898985
+      },
+      {
+        "layer": 3,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.24927638471126556,
+        "enrichment_matched": 1.001576864131363,
+        "enrichment_specific": 0.9811080868772881,
+        "perm_mean": 1.0000852459963128,
+        "perm_std": 0.006866104306805107
+      },
+      {
+        "layer": 3,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.32801076769828796,
+        "enrichment_matched": 0.9977429165547753,
+        "enrichment_specific": 1.0109528205052247,
+        "perm_mean": 0.9998089473990656,
+        "perm_std": 0.006184399259242187
+      },
+      {
+        "layer": 3,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.42835426330566406,
+        "enrichment_matched": 1.0141844291907514,
+        "enrichment_specific": 0.9611590610222172,
+        "perm_mean": 1.0001038846583723,
+        "perm_std": 0.004815334365181104
+      },
+      {
+        "layer": 4,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.4498579800128937,
+        "enrichment_matched": 1.0122687178566698,
+        "enrichment_specific": 1.0026127324443481,
+        "perm_mean": 1.0004123859348637,
+        "perm_std": 0.004969420433874858
+      },
+      {
+        "layer": 4,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.2673836946487427,
+        "enrichment_matched": 1.0108683139463015,
+        "enrichment_specific": 0.9728258736795294,
+        "perm_mean": 1.000257488202445,
+        "perm_std": 0.0077462738711701375
+      },
+      {
+        "layer": 4,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.2973625063896179,
+        "enrichment_matched": 1.0215645558594686,
+        "enrichment_specific": 0.9645965448483264,
+        "perm_mean": 1.0008728493919714,
+        "perm_std": 0.007160572657621403
+      },
+      {
+        "layer": 5,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.4620666205883026,
+        "enrichment_matched": 1.0073277178762023,
+        "enrichment_specific": 1.005585355239932,
+        "perm_mean": 0.9996938138344572,
+        "perm_std": 0.004503046556587039
+      },
+      {
+        "layer": 5,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.25577327609062195,
+        "enrichment_matched": 0.9945119842785887,
+        "enrichment_specific": 1.0026310557600844,
+        "perm_mean": 0.9996903552600354,
+        "perm_std": 0.007257370494219947
+      },
+      {
+        "layer": 5,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.28455811738967896,
+        "enrichment_matched": 1.0015775032895746,
+        "enrichment_specific": 0.9901558571447056,
+        "perm_mean": 1.0003227613389623,
+        "perm_std": 0.007011995128029996
+      },
+      {
+        "layer": 6,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.5012157559394836,
+        "enrichment_matched": 0.9952117835385649,
+        "enrichment_specific": 1.0187163944856226,
+        "perm_mean": 1.00020057581006,
+        "perm_std": 0.003608541218623558
+      },
+      {
+        "layer": 6,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.25556251406669617,
+        "enrichment_matched": 1.0034906057683255,
+        "enrichment_specific": 0.9655753525397435,
+        "perm_mean": 0.9987282570405582,
+        "perm_std": 0.006858378593373108
+      },
+      {
+        "layer": 6,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.2441292107105255,
+        "enrichment_matched": 1.0100537849195075,
+        "enrichment_specific": 1.0214782991502407,
+        "perm_mean": 1.000928890960385,
+        "perm_std": 0.009957501383378897
+      },
+      {
+        "layer": 7,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.48031851649284363,
+        "enrichment_matched": 0.9973705464138769,
+        "enrichment_specific": 0.976578578124319,
+        "perm_mean": 1.0001855474054329,
+        "perm_std": 0.003902141794839195
+      },
+      {
+        "layer": 7,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.25590071082115173,
+        "enrichment_matched": 1.020187038468307,
+        "enrichment_specific": 0.9820047375879859,
+        "perm_mean": 1.000119790829329,
+        "perm_std": 0.007748390985547491
+      },
+      {
+        "layer": 7,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.27349308133125305,
+        "enrichment_matched": 1.0221055302306683,
+        "enrichment_specific": 0.9932450490017815,
+        "perm_mean": 0.9996011898291373,
+        "perm_std": 0.006542857925462482
+      },
+      {
+        "layer": 8,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.47900310158729553,
+        "enrichment_matched": 1.0018950196024903,
+        "enrichment_specific": 0.9763997395833333,
+        "perm_mean": 1.0005614464088888,
+        "perm_std": 0.0034716277824708907
+      },
+      {
+        "layer": 8,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.25487658381462097,
+        "enrichment_matched": 1.0099255681499189,
+        "enrichment_specific": 0.9913942451423847,
+        "perm_mean": 1.0000962326867993,
+        "perm_std": 0.006375430130312175
+      },
+      {
+        "layer": 8,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.2736930847167969,
+        "enrichment_matched": 1.015441009963768,
+        "enrichment_specific": 0.9982273522114986,
+        "perm_mean": 0.9999913201815841,
+        "perm_std": 0.0060640245314920556
+      },
+      {
+        "layer": 9,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.4828709065914154,
+        "enrichment_matched": 0.9986205015716288,
+        "enrichment_specific": 0.9898319217782972,
+        "perm_mean": 1.0001546435568005,
+        "perm_std": 0.0036349437339743378
+      },
+      {
+        "layer": 9,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.25493064522743225,
+        "enrichment_matched": 1.0048627247677946,
+        "enrichment_specific": 0.9981092934495401,
+        "perm_mean": 0.999041766338962,
+        "perm_std": 0.005989169140142424
+      },
+      {
+        "layer": 9,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.2664366364479065,
+        "enrichment_matched": 1.0139728219052795,
+        "enrichment_specific": 1.0152139597191803,
+        "perm_mean": 1.0000547479032553,
+        "perm_std": 0.006721734624018805
+      },
+      {
+        "layer": 10,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.48905718326568604,
+        "enrichment_matched": 0.9990202022366593,
+        "enrichment_specific": 0.9772423141671025,
+        "perm_mean": 0.9997582202475443,
+        "perm_std": 0.0038772751260583212
+      },
+      {
+        "layer": 10,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.24251291155815125,
+        "enrichment_matched": 1.0036562067256514,
+        "enrichment_specific": 0.9735353435266301,
+        "perm_mean": 0.9977637819109557,
+        "perm_std": 0.008334649145438832
+      },
+      {
+        "layer": 10,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.2716647684574127,
+        "enrichment_matched": 1.0105309083044807,
+        "enrichment_specific": 0.9754730714082385,
+        "perm_mean": 0.9997862055985866,
+        "perm_std": 0.009143824727234252
+      },
+      {
+        "layer": 11,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.5179979205131531,
+        "enrichment_matched": 1.0031093054810971,
+        "enrichment_specific": 0.9772191493248507,
+        "perm_mean": 1.0002238032129602,
+        "perm_std": 0.003899389453936712
+      },
+      {
+        "layer": 11,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.24702733755111694,
+        "enrichment_matched": 1.0250025791990776,
+        "enrichment_specific": 0.9739407655085479,
+        "perm_mean": 1.000372778002329,
+        "perm_std": 0.006996164140308571
+      },
+      {
+        "layer": 11,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.24559064209461212,
+        "enrichment_matched": 1.0123023131306381,
+        "enrichment_specific": 1.0005661819436726,
+        "perm_mean": 1.0011492424164783,
+        "perm_std": 0.007368700919972182
+      },
+      {
+        "layer": 12,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.5321622490882874,
+        "enrichment_matched": 1.0066074683902477,
+        "enrichment_specific": 0.9941964462046178,
+        "perm_mean": 0.9996167323979087,
+        "perm_std": 0.0032358084283642587
+      },
+      {
+        "layer": 12,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.24344280362129211,
+        "enrichment_matched": 0.9997124126940257,
+        "enrichment_specific": 0.9777860548373213,
+        "perm_mean": 0.9994806252629529,
+        "perm_std": 0.00651478194195119
+      },
+      {
+        "layer": 12,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.23058761656284332,
+        "enrichment_matched": 1.0121567884399638,
+        "enrichment_specific": 0.990867189117389,
+        "perm_mean": 1.000136298082098,
+        "perm_std": 0.008130074659858651
+      },
+      {
+        "layer": 13,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.6030562520027161,
+        "enrichment_matched": 1.0001636312715105,
+        "enrichment_specific": 0.9833376470802552,
+        "perm_mean": 1.0002250323280146,
+        "perm_std": 0.0028308287556283816
+      },
+      {
+        "layer": 13,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.208625927567482,
+        "enrichment_matched": 1.0183388823995307,
+        "enrichment_specific": 0.960634239547921,
+        "perm_mean": 1.000543332695758,
+        "perm_std": 0.007755938839286291
+      },
+      {
+        "layer": 13,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.1965453028678894,
+        "enrichment_matched": 1.0227489879905853,
+        "enrichment_specific": 0.9747326902764611,
+        "perm_mean": 0.9979603440964937,
+        "perm_std": 0.007375903936998222
+      },
+      {
+        "layer": 14,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.6230870485305786,
+        "enrichment_matched": 0.9989460889884115,
+        "enrichment_specific": 0.9745586932619912,
+        "perm_mean": 1.0000816729841446,
+        "perm_std": 0.0024018950286949677
+      },
+      {
+        "layer": 14,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.20215950906276703,
+        "enrichment_matched": 1.002129571896206,
+        "enrichment_specific": 0.9515262108966396,
+        "perm_mean": 1.000098420033646,
+        "perm_std": 0.00717608987182717
+      },
+      {
+        "layer": 14,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.17695598304271698,
+        "enrichment_matched": 1.0139252489609873,
+        "enrichment_specific": 0.9660471406774375,
+        "perm_mean": 1.000566608358821,
+        "perm_std": 0.007280163876077649
+      },
+      {
+        "layer": 15,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.6701323390007019,
+        "enrichment_matched": 0.9992736854497674,
+        "enrichment_specific": 0.96323451171194,
+        "perm_mean": 1.0004442766418522,
+        "perm_std": 0.0022499810765662202
+      },
+      {
+        "layer": 15,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.1813434362411499,
+        "enrichment_matched": 0.9896229546833365,
+        "enrichment_specific": 0.9600424560376624,
+        "perm_mean": 1.000856296988009,
+        "perm_std": 0.007653361947208652
+      },
+      {
+        "layer": 15,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.15190409123897552,
+        "enrichment_matched": 1.0394735331751566,
+        "enrichment_specific": 0.9762897996889165,
+        "perm_mean": 1.000449447012744,
+        "perm_std": 0.00772685073721288
+      },
+      {
+        "layer": 16,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.6657553911209106,
+        "enrichment_matched": 1.0006572957757784,
+        "enrichment_specific": 0.9875675025844175,
+        "perm_mean": 0.9997761905195829,
+        "perm_std": 0.002024625001684557
+      },
+      {
+        "layer": 16,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.17844809591770172,
+        "enrichment_matched": 0.9900278262678683,
+        "enrichment_specific": 0.958112027688339,
+        "perm_mean": 0.9997256537044751,
+        "perm_std": 0.006999954059306885
+      },
+      {
+        "layer": 16,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.15878582000732422,
+        "enrichment_matched": 1.0281632861901535,
+        "enrichment_specific": 0.9984335267560419,
+        "perm_mean": 1.0008994074737907,
+        "perm_std": 0.008066125091870635
+      },
+      {
+        "layer": 17,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.666348934173584,
+        "enrichment_matched": 1.0014444197832582,
+        "enrichment_specific": 0.9886379268545153,
+        "perm_mean": 1.000103699235949,
+        "perm_std": 0.0019412983766728704
+      },
+      {
+        "layer": 17,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.1807529330253601,
+        "enrichment_matched": 0.9958778047085175,
+        "enrichment_specific": 0.9663841109229264,
+        "perm_mean": 0.9993805412509458,
+        "perm_std": 0.006461042729361763
+      },
+      {
+        "layer": 17,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.15776391327381134,
+        "enrichment_matched": 1.0303888203614393,
+        "enrichment_specific": 0.992456327089871,
+        "perm_mean": 1.000277476247731,
+        "perm_std": 0.007426732951095166
+      },
+      {
+        "layer": 18,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.6112681031227112,
+        "enrichment_matched": 0.9973980794863633,
+        "enrichment_specific": 0.9848964696482468,
+        "perm_mean": 0.999961609539724,
+        "perm_std": 0.0020554431419461967
+      },
+      {
+        "layer": 18,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.1913205087184906,
+        "enrichment_matched": 0.9923193968843276,
+        "enrichment_specific": 0.9655480165361859,
+        "perm_mean": 0.9997435451347475,
+        "perm_std": 0.006175107920111275
+      },
+      {
+        "layer": 18,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.20161914825439453,
+        "enrichment_matched": 1.0374774261934674,
+        "enrichment_specific": 0.9631244228474765,
+        "perm_mean": 0.9995301167090334,
+        "perm_std": 0.005779285439919238
+      },
+      {
+        "layer": 19,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.5887776017189026,
+        "enrichment_matched": 1.0037716373221772,
+        "enrichment_specific": 0.9820841386228426,
+        "perm_mean": 0.9999443252532627,
+        "perm_std": 0.002566227298853332
+      },
+      {
+        "layer": 19,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.20541448891162872,
+        "enrichment_matched": 1.0078104425178334,
+        "enrichment_specific": 0.9737570109560233,
+        "perm_mean": 0.9999690020990076,
+        "perm_std": 0.005685559496576007
+      },
+      {
+        "layer": 19,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.2176043540239334,
+        "enrichment_matched": 1.0381284589973743,
+        "enrichment_specific": 0.9644390090240095,
+        "perm_mean": 0.9982136488420992,
+        "perm_std": 0.005666220869639158
+      },
+      {
+        "layer": 20,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.5402066111564636,
+        "enrichment_matched": 1.007074379393896,
+        "enrichment_specific": 0.9913702609648765,
+        "perm_mean": 0.9992648663861854,
+        "perm_std": 0.0027630851558531552
+      },
+      {
+        "layer": 20,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.2157137244939804,
+        "enrichment_matched": 1.0149235163589443,
+        "enrichment_specific": 0.9620649478758063,
+        "perm_mean": 1.0001927497044991,
+        "perm_std": 0.004810888052037494
+      },
+      {
+        "layer": 20,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.2666611969470978,
+        "enrichment_matched": 1.0621991996203373,
+        "enrichment_specific": 0.9552430880452133,
+        "perm_mean": 1.0005930883985787,
+        "perm_std": 0.005621990494873417
+      },
+      {
+        "layer": 21,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.5092313289642334,
+        "enrichment_matched": 1.0029317670052549,
+        "enrichment_specific": 0.9961574134135013,
+        "perm_mean": 1.0002498812334177,
+        "perm_std": 0.003173949808554723
+      },
+      {
+        "layer": 21,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.2214612513780594,
+        "enrichment_matched": 1.0082148300272658,
+        "enrichment_specific": 0.9796541392221277,
+        "perm_mean": 1.0002066182499654,
+        "perm_std": 0.006266442417282317
+      },
+      {
+        "layer": 21,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.2856609523296356,
+        "enrichment_matched": 1.0479108015858893,
+        "enrichment_specific": 0.9536313066256429,
+        "perm_mean": 0.9992583734986725,
+        "perm_std": 0.004653411618706095
+      },
+      {
+        "layer": 22,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.4663059711456299,
+        "enrichment_matched": 1.0008927088402082,
+        "enrichment_specific": 0.988164649016355,
+        "perm_mean": 1.0001747940321635,
+        "perm_std": 0.0031475769138740936
+      },
+      {
+        "layer": 22,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.23902618885040283,
+        "enrichment_matched": 1.0057761794421411,
+        "enrichment_specific": 0.9611228613008848,
+        "perm_mean": 1.0000727343972142,
+        "perm_std": 0.005844253790471298
+      },
+      {
+        "layer": 22,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.3113195598125458,
+        "enrichment_matched": 1.0501358139935661,
+        "enrichment_specific": 0.9594038214477368,
+        "perm_mean": 1.000450799775965,
+        "perm_std": 0.0041031493428560105
+      },
+      {
+        "layer": 23,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.400920033454895,
+        "enrichment_matched": 0.9968070758947928,
+        "enrichment_specific": 0.9822756396177922,
+        "perm_mean": 1.0000188402380334,
+        "perm_std": 0.0030669523308744563
+      },
+      {
+        "layer": 23,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.2512766420841217,
+        "enrichment_matched": 1.0118825676735868,
+        "enrichment_specific": 0.97170018152213,
+        "perm_mean": 1.0003176855880223,
+        "perm_std": 0.004929118847753819
+      },
+      {
+        "layer": 23,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.36370939016342163,
+        "enrichment_matched": 1.0407460713338947,
+        "enrichment_specific": 0.9946496875715056,
+        "perm_mean": 1.0011263556870633,
+        "perm_std": 0.003586105032917332
+      },
+      {
+        "layer": 24,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.3244001865386963,
+        "enrichment_matched": 0.9979830631370709,
+        "enrichment_specific": 1.0027784616212299,
+        "perm_mean": 0.9998195300450142,
+        "perm_std": 0.004111871559981281
+      },
+      {
+        "layer": 24,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.2781442105770111,
+        "enrichment_matched": 1.002381951440933,
+        "enrichment_specific": 0.9782532249035696,
+        "perm_mean": 1.0005681725564823,
+        "perm_std": 0.0040411353068597645
+      },
+      {
+        "layer": 24,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.4164997637271881,
+        "enrichment_matched": 1.0479011254462915,
+        "enrichment_specific": 0.985731074334521,
+        "perm_mean": 0.9996697090767526,
+        "perm_std": 0.003959822106021463
+      },
+      {
+        "layer": 25,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.2849031686782837,
+        "enrichment_matched": 0.9981358323978189,
+        "enrichment_specific": 0.9779464210925242,
+        "perm_mean": 1.0003399137644242,
+        "perm_std": 0.0036776485280146836
+      },
+      {
+        "layer": 25,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.2946731746196747,
+        "enrichment_matched": 1.006057306822495,
+        "enrichment_specific": 0.9773877834176419,
+        "perm_mean": 1.0000915177034804,
+        "perm_std": 0.0034084243203544046
+      },
+      {
+        "layer": 25,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.43483787775039673,
+        "enrichment_matched": 1.0312383482927523,
+        "enrichment_specific": 0.9767544372643719,
+        "perm_mean": 0.9997823754903007,
+        "perm_std": 0.0035457924847033125
+      },
+      {
+        "layer": 26,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.23171518743038177,
+        "enrichment_matched": 0.9916026647767024,
+        "enrichment_specific": 0.9752957970527425,
+        "perm_mean": 1.000331030820021,
+        "perm_std": 0.005205901614922226
+      },
+      {
+        "layer": 26,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.3118371367454529,
+        "enrichment_matched": 0.9936646348928235,
+        "enrichment_specific": 0.9572678144340568,
+        "perm_mean": 0.9996786416946821,
+        "perm_std": 0.00458706268450656
+      },
+      {
+        "layer": 26,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.4671001434326172,
+        "enrichment_matched": 1.0322718754817328,
+        "enrichment_specific": 0.9777457584397065,
+        "perm_mean": 0.9996865021923353,
+        "perm_std": 0.003858391711816447
+      },
+      {
+        "layer": 27,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.1926666498184204,
+        "enrichment_matched": 0.9982179587267348,
+        "enrichment_specific": 0.9469260903415653,
+        "perm_mean": 0.9994439249483308,
+        "perm_std": 0.008917028052348648
+      },
+      {
+        "layer": 27,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.31413865089416504,
+        "enrichment_matched": 1.0030048327881402,
+        "enrichment_specific": 0.9544555578936759,
+        "perm_mean": 1.0000230242552894,
+        "perm_std": 0.0060968495144010535
+      },
+      {
+        "layer": 27,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.5065171718597412,
+        "enrichment_matched": 1.0257706138976197,
+        "enrichment_specific": 0.9714123713920306,
+        "perm_mean": 0.9999209070939906,
+        "perm_std": 0.003360941799599814
+      },
+      {
+        "layer": 28,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.16971616446971893,
+        "enrichment_matched": 0.9613002504298265,
+        "enrichment_specific": 0.9005206545692773,
+        "perm_mean": 1.0004941696595038,
+        "perm_std": 0.008930839543303851
+      },
+      {
+        "layer": 28,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.29814279079437256,
+        "enrichment_matched": 0.9981725943082964,
+        "enrichment_specific": 0.9453519238587702,
+        "perm_mean": 0.9996133515501846,
+        "perm_std": 0.005837367960402899
+      },
+      {
+        "layer": 28,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.5305072069168091,
+        "enrichment_matched": 1.0109466061889372,
+        "enrichment_specific": 0.957635770449246,
+        "perm_mean": 0.9997574779465368,
+        "perm_std": 0.003250803387894098
+      },
+      {
+        "layer": 29,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.15417732298374176,
+        "enrichment_matched": 0.919420175663445,
+        "enrichment_specific": 0.854512596396389,
+        "perm_mean": 0.9989854461619144,
+        "perm_std": 0.01057530599630149
+      },
+      {
+        "layer": 29,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.2935587465763092,
+        "enrichment_matched": 0.9835144171343698,
+        "enrichment_specific": 0.8912818302170502,
+        "perm_mean": 1.0011276438392804,
+        "perm_std": 0.0075676318816221095
+      },
+      {
+        "layer": 29,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.5374407172203064,
+        "enrichment_matched": 1.0067620700470812,
+        "enrichment_specific": 0.9239263813864735,
+        "perm_mean": 0.9999312697724239,
+        "perm_std": 0.003456007043034599
+      },
+      {
+        "layer": 30,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.17333298921585083,
+        "enrichment_matched": 0.8718953450520833,
+        "enrichment_specific": 0.7739435618891377,
+        "perm_mean": 0.9994715915613007,
+        "perm_std": 0.00835440813400261
+      },
+      {
+        "layer": 30,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.28482621908187866,
+        "enrichment_matched": 1.0175102608417175,
+        "enrichment_specific": 0.8511906388414454,
+        "perm_mean": 0.9983813459832205,
+        "perm_std": 0.012664763819395533
+      },
+      {
+        "layer": 30,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.5269141793251038,
+        "enrichment_matched": 1.0108178341769953,
+        "enrichment_specific": 0.8782716056791808,
+        "perm_mean": 0.9997141981641724,
+        "perm_std": 0.0034136204705930177
+      },
+      {
+        "layer": 31,
+        "lang": "en",
+        "module": "down_proj",
+        "frac_matched": 0.17284391820430756,
+        "enrichment_matched": 0.7612566548009072,
+        "enrichment_specific": 0.724506213242705,
+        "perm_mean": 1.0007988248435402,
+        "perm_std": 0.017659647032644388
+      },
+      {
+        "layer": 31,
+        "lang": "hi",
+        "module": "down_proj",
+        "frac_matched": 0.341803640127182,
+        "enrichment_matched": 0.9943378621881659,
+        "enrichment_specific": 0.6832324231518861,
+        "perm_mean": 1.002240611856634,
+        "perm_std": 0.022205912721019246
+      },
+      {
+        "layer": 31,
+        "lang": "sw",
+        "module": "down_proj",
+        "frac_matched": 0.4288862943649292,
+        "enrichment_matched": 0.9992709111028157,
+        "enrichment_specific": 0.7725926270212256,
+        "perm_mean": 1.0008096705795826,
+        "perm_std": 0.009536766287258164
+      }
+    ]
+  }
+}

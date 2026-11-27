@@ -1,0 +1,9 @@
+{
+  "per_rep_angles": [
+    25.18969609383038,
+    25.482939785365378,
+    21.957187415480156
+  ],
+  "mean": 24.209941098225304,
+  "design": "5 atoms (2 shared + 3 language-specific), noise 0.05, 3 reps"
+}

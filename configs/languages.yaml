@@ -1,0 +1,106 @@
+# Language inventory for P1/P2.
+# local_path is a placeholder: point it to your own copy of the corpus.
+# Do NOT commit raw corpora into the repo; only manifests and checksums.
+
+languages:
+  - code: en
+    name: English
+    script: Latin
+    family: Indo-European
+    resource: high
+    local_path: data/raw/en
+    token_budget: 50_000_000
+    eval: [mmlu, hellaswag, wikitext2]
+    heldout: false
+
+  - code: de
+    name: German
+    script: Latin
+    family: Indo-European
+    resource: high
+    local_path: data/raw/de
+    token_budget: 50_000_000
+    eval: [flores, mmlu_prox]
+    heldout: false
+
+  - code: zh
+    name: Chinese
+    script: Han
+    family: Sino-Tibetan
+    resource: high
+    local_path: data/raw/zh
+    token_budget: 50_000_000
+    eval: [flores, mmlu_prox]
+    heldout: false
+
+  - code: hi
+    name: Hindi
+    script: Devanagari
+    family: Indo-European
+    resource: mid
+    local_path: data/raw/hi
+    token_budget: 30_000_000
+    eval: [flores, mmlu_prox]
+    heldout: false
+
+  - code: id
+    name: Indonesian
+    script: Latin
+    family: Austronesian
+    resource: mid
+    local_path: data/raw/id
+    token_budget: 30_000_000
+    eval: [flores, mmlu_prox]
+    heldout: false
+
+  - code: is
+    name: Icelandic
+    script: Latin
+    family: Indo-European
+    resource: mid
+    local_path: data/raw/is
+    token_budget: 20_000_000
+    eval: [flores]
+    heldout: false
+
+  - code: sw
+    name: Swahili
+    script: Latin
+    family: Niger-Congo
+    resource: low
+    local_path: data/raw/sw
+    token_budget: 20_000_000
+    eval: [flores]
+    heldout: false
+
+  - code: jv
+    name: Javanese
+    script: Latin
+    family: Austronesian
+    resource: low
+    local_path: data/raw/jv
+    token_budget: 10_000_000
+    eval: [flores]
+    heldout: false
+
+  - code: su
+    name: Sundanese
+    script: Latin
+    family: Austronesian
+    resource: low
+    local_path: data/raw/su
+    token_budget: 10_000_000
+    eval: [flores]
+    heldout: false
+
+  # Originally held out for H4; trained now for the high-discriminability
+  # follow-up experiment (H1 identifiability with a Ge'ez-script language).
+  - code: am
+    name: Amharic
+    script: Ge'ez
+    family: Afro-Asiatic
+    resource: low
+    local_path: data/raw/am
+    token_budget: 10_000_000
+    eval: [flores]
+    heldout: false

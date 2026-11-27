@@ -1,0 +1,875 @@
+{
+  "results": {
+    "gate_proj": [
+      {
+        "layer": 0,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 1.0123176978471584
+      },
+      {
+        "layer": 0,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9868134824101796
+      },
+      {
+        "layer": 0,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9845732504428767
+      },
+      {
+        "layer": 1,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 1.0174600752233707
+      },
+      {
+        "layer": 1,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9701149621929334
+      },
+      {
+        "layer": 1,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9991247447583361
+      },
+      {
+        "layer": 2,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 1.0417035505148613
+      },
+      {
+        "layer": 2,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9432830613659274
+      },
+      {
+        "layer": 2,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9846566679175764
+      },
+      {
+        "layer": 3,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 1.0266718076946522
+      },
+      {
+        "layer": 3,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 0.950108883625099
+      },
+      {
+        "layer": 3,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9602446316340782
+      },
+      {
+        "layer": 4,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 1.0287032971496657
+      },
+      {
+        "layer": 4,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9509997920527291
+      },
+      {
+        "layer": 4,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9392254516495322
+      },
+      {
+        "layer": 5,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 1.0144756008739986
+      },
+      {
+        "layer": 5,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9698062098490077
+      },
+      {
+        "layer": 5,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9523983133492631
+      },
+      {
+        "layer": 6,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9927775267946162
+      },
+      {
+        "layer": 6,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9895042314510683
+      },
+      {
+        "layer": 6,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9840409008424673
+      },
+      {
+        "layer": 7,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9975475885972717
+      },
+      {
+        "layer": 7,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9810734396741652
+      },
+      {
+        "layer": 7,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9815381556536587
+      },
+      {
+        "layer": 8,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9968034926744244
+      },
+      {
+        "layer": 8,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9808868710005817
+      },
+      {
+        "layer": 8,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9532113424161586
+      },
+      {
+        "layer": 9,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9929629027607795
+      },
+      {
+        "layer": 9,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9554363422471862
+      },
+      {
+        "layer": 9,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9447966127429329
+      },
+      {
+        "layer": 10,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9862552761280061
+      },
+      {
+        "layer": 10,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9538595010946085
+      },
+      {
+        "layer": 10,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9561886785131941
+      },
+      {
+        "layer": 11,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9823448309663974
+      },
+      {
+        "layer": 11,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9475776775800607
+      },
+      {
+        "layer": 11,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9405297820501352
+      },
+      {
+        "layer": 12,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9749718339088169
+      },
+      {
+        "layer": 12,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9709330249013683
+      },
+      {
+        "layer": 12,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9669128450075618
+      },
+      {
+        "layer": 13,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9605490110218728
+      },
+      {
+        "layer": 13,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9631582406850961
+      },
+      {
+        "layer": 13,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9900544992681829
+      },
+      {
+        "layer": 14,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9254772206341566
+      },
+      {
+        "layer": 14,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 0.9621045530054493
+      },
+      {
+        "layer": 14,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 1.0105814029305766
+      },
+      {
+        "layer": 15,
+        "lang": "en",
+        "module": "gate_proj",
+        "enrichment_matched": 0.8255484465604077
+      },
+      {
+        "layer": 15,
+        "lang": "hi",
+        "module": "gate_proj",
+        "enrichment_matched": 1.0172180022040302
+      },
+      {
+        "layer": 15,
+        "lang": "sw",
+        "module": "gate_proj",
+        "enrichment_matched": 1.0362424266581634
+      }
+    ],
+    "up_proj": [
+      {
+        "layer": 0,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 0.9994458805510814
+      },
+      {
+        "layer": 0,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 1.000612727182354
+      },
+      {
+        "layer": 0,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 0.998079896506713
+      },
+      {
+        "layer": 1,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 1.0146935188277417
+      },
+      {
+        "layer": 1,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 1.0067430663033456
+      },
+      {
+        "layer": 1,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 1.0326615587634727
+      },
+      {
+        "layer": 2,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 1.0185497516454813
+      },
+      {
+        "layer": 2,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 1.0169912424395162
+      },
+      {
+        "layer": 2,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 1.0431689666348254
+      },
+      {
+        "layer": 3,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 1.0079853668014467
+      },
+      {
+        "layer": 3,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 1.0312442638554316
+      },
+      {
+        "layer": 3,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 1.0664920250426753
+      },
+      {
+        "layer": 4,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 1.0081596402845692
+      },
+      {
+        "layer": 4,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 1.016519041652628
+      },
+      {
+        "layer": 4,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 1.0827177759872715
+      },
+      {
+        "layer": 5,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 1.0052302639065913
+      },
+      {
+        "layer": 5,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 1.0308511214552116
+      },
+      {
+        "layer": 5,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 1.0814174685484799
+      },
+      {
+        "layer": 6,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 1.0014840123185131
+      },
+      {
+        "layer": 6,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 1.0190245023176572
+      },
+      {
+        "layer": 6,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 1.095232493841826
+      },
+      {
+        "layer": 7,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 0.9949570914887307
+      },
+      {
+        "layer": 7,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 1.0253753379014958
+      },
+      {
+        "layer": 7,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 1.12132026048102
+      },
+      {
+        "layer": 8,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 0.9973414937103017
+      },
+      {
+        "layer": 8,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 1.0490476243228257
+      },
+      {
+        "layer": 8,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 1.0898865384091898
+      },
+      {
+        "layer": 9,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 0.9988013159598004
+      },
+      {
+        "layer": 9,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 1.0515931091724933
+      },
+      {
+        "layer": 9,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 1.1442896974381624
+      },
+      {
+        "layer": 10,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 1.0064430780119076
+      },
+      {
+        "layer": 10,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 1.0564973600618133
+      },
+      {
+        "layer": 10,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 1.1029378216251795
+      },
+      {
+        "layer": 11,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 1.0108994647537815
+      },
+      {
+        "layer": 11,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 1.031391644934841
+      },
+      {
+        "layer": 11,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 1.0872574434935591
+      },
+      {
+        "layer": 12,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 1.011074888939951
+      },
+      {
+        "layer": 12,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 0.9766796445827507
+      },
+      {
+        "layer": 12,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 0.9850425017877105
+      },
+      {
+        "layer": 13,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 1.0028701959533066
+      },
+      {
+        "layer": 13,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 0.9611529370287916
+      },
+      {
+        "layer": 13,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 0.9575891286450123
+      },
+      {
+        "layer": 14,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 1.0349451261387115
+      },
+      {
+        "layer": 14,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 0.9559065523520908
+      },
+      {
+        "layer": 14,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 0.9500624720558747
+      },
+      {
+        "layer": 15,
+        "lang": "en",
+        "module": "up_proj",
+        "enrichment_matched": 1.0211238268173124
+      },
+      {
+        "layer": 15,
+        "lang": "hi",
+        "module": "up_proj",
+        "enrichment_matched": 0.915921228058092
+      },
+      {
+        "layer": 15,
+        "lang": "sw",
+        "module": "up_proj",
+        "enrichment_matched": 0.9262081402036261
+      }
+    ],
+    "down_proj": [
+      {
+        "layer": 0,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 1.001552702916475
+      },
+      {
+        "layer": 0,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 1.0000257663384169
+      },
+      {
+        "layer": 0,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 0.9921253418697166
+      },
+      {
+        "layer": 1,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 1.000738409907148
+      },
+      {
+        "layer": 1,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 1.0079929685441913
+      },
+      {
+        "layer": 1,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 1.040815970760357
+      },
+      {
+        "layer": 2,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 1.0019908437688594
+      },
+      {
+        "layer": 2,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 1.016319540700605
+      },
+      {
+        "layer": 2,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 1.0506972400382095
+      },
+      {
+        "layer": 3,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 1.003727351115491
+      },
+      {
+        "layer": 3,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 1.0296517425504883
+      },
+      {
+        "layer": 3,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 1.0627192870790658
+      },
+      {
+        "layer": 4,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 1.0038633334751794
+      },
+      {
+        "layer": 4,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 1.0231728278723047
+      },
+      {
+        "layer": 4,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 1.0795628586678634
+      },
+      {
+        "layer": 5,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 1.0037287901720684
+      },
+      {
+        "layer": 5,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 1.029379795527734
+      },
+      {
+        "layer": 5,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 1.0751450449461653
+      },
+      {
+        "layer": 6,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 1.007149145824246
+      },
+      {
+        "layer": 6,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 1.026305792608055
+      },
+      {
+        "layer": 6,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 1.0808286524530668
+      },
+      {
+        "layer": 7,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 1.0031295179048043
+      },
+      {
+        "layer": 7,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 1.0296367015378594
+      },
+      {
+        "layer": 7,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 1.1017071610293108
+      },
+      {
+        "layer": 8,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 1.0087083284227372
+      },
+      {
+        "layer": 8,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 1.0345911333351512
+      },
+      {
+        "layer": 8,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 1.0783617398464722
+      },
+      {
+        "layer": 9,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 1.0049268506696007
+      },
+      {
+        "layer": 9,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 1.0461787995342342
+      },
+      {
+        "layer": 9,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 1.1553155366607775
+      },
+      {
+        "layer": 10,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 1.0113200762826873
+      },
+      {
+        "layer": 10,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 1.040790063208276
+      },
+      {
+        "layer": 10,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 1.1023303333682384
+      },
+      {
+        "layer": 11,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 1.0140205873743124
+      },
+      {
+        "layer": 11,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 1.038338067766772
+      },
+      {
+        "layer": 11,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 1.1173132199974156
+      },
+      {
+        "layer": 12,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 1.0102165153434686
+      },
+      {
+        "layer": 12,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 0.991425913903316
+      },
+      {
+        "layer": 12,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 1.0088219399329301
+      },
+      {
+        "layer": 13,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 1.000825705955229
+      },
+      {
+        "layer": 13,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 0.9662533206539554
+      },
+      {
+        "layer": 13,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 0.966063958356789
+      },
+      {
+        "layer": 14,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 1.0377842926782024
+      },
+      {
+        "layer": 14,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 0.9674375269336632
+      },
+      {
+        "layer": 14,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 0.9634256914900824
+      },
+      {
+        "layer": 15,
+        "lang": "en",
+        "module": "down_proj",
+        "enrichment_matched": 0.9781970512576219
+      },
+      {
+        "layer": 15,
+        "lang": "hi",
+        "module": "down_proj",
+        "enrichment_matched": 1.1010433475676953
+      },
+      {
+        "layer": 15,
+        "lang": "sw",
+        "module": "down_proj",
+        "enrichment_matched": 0.9354049341555819
+      }
+    ]
+  },
+  "note": "per-layer enrichment, full FT 1B, seed 0"
+}

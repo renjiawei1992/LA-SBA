@@ -1,0 +1,185 @@
+{
+  "raw_update_similarity": {
+    "llama-3.1-8b-ms/q_proj/en": {
+      "relative_frobenius": [
+        1.348286747932434,
+        1.3669581413269043,
+        1.399532437324524
+      ],
+      "top32_subspace_angles_deg": [
+        68.45538330078125,
+        67.95523071289062,
+        67.30165100097656
+      ]
+    },
+    "llama-3.1-8b-ms/q_proj/hi": {
+      "relative_frobenius": [
+        1.3164318799972534,
+        1.3176215887069702,
+        1.3978230953216553
+      ],
+      "top32_subspace_angles_deg": [
+        75.29733276367188,
+        75.517333984375,
+        70.11819458007812
+      ]
+    },
+    "llama-3.1-8b-ms/q_proj/sw": {
+      "relative_frobenius": [
+        1.3848936557769775,
+        1.4047855138778687,
+        1.4111870527267456
+      ],
+      "top32_subspace_angles_deg": [
+        61.76258087158203,
+        58.87626647949219,
+        60.183719635009766
+      ]
+    },
+    "llama-3.1-8b-ms/gate_proj/en": {
+      "relative_frobenius": [
+        1.340425729751587,
+        1.3605878353118896,
+        1.404190182685852
+      ],
+      "top32_subspace_angles_deg": [
+        59.420433044433594,
+        59.268959045410156,
+        59.980674743652344
+      ]
+    },
+    "llama-3.1-8b-ms/gate_proj/hi": {
+      "relative_frobenius": [
+        1.2673717737197876,
+        1.2671055793762207,
+        1.37082040309906
+      ],
+      "top32_subspace_angles_deg": [
+        71.61471557617188,
+        71.66201782226562,
+        62.33218002319336
+      ]
+    },
+    "llama-3.1-8b-ms/gate_proj/sw": {
+      "relative_frobenius": [
+        1.322549819946289,
+        1.3400688171386719,
+        1.3218775987625122
+      ],
+      "top32_subspace_angles_deg": [
+        43.201087951660156,
+        41.73311233520508,
+        42.163795471191406
+      ]
+    },
+    "llama-3.1-8b-ms/down_proj/en": {
+      "relative_frobenius": [
+        1.3435801267623901,
+        1.3701391220092773,
+        1.4217523336410522
+      ],
+      "top32_subspace_angles_deg": [
+        70.58547973632812,
+        70.19943237304688,
+        70.21163940429688
+      ]
+    },
+    "llama-3.1-8b-ms/down_proj/hi": {
+      "relative_frobenius": [
+        1.3076090812683105,
+        1.308197259902954,
+        1.3885294198989868
+      ],
+      "top32_subspace_angles_deg": [
+        74.5815200805664,
+        74.8719482421875,
+        71.039794921875
+      ]
+    },
+    "llama-3.1-8b-ms/down_proj/sw": {
+      "relative_frobenius": [
+        1.3812590837478638,
+        1.4012224674224854,
+        1.3789186477661133
+      ],
+      "top32_subspace_angles_deg": [
+        65.66118621826172,
+        65.79480743408203,
+        65.44902038574219
+      ]
+    },
+    "mistral-nemo-12b/q_proj/en": {
+      "relative_frobenius": [
+        1.4478477239608765,
+        1.4154067039489746,
+        1.3666285276412964
+      ],
+      "top32_subspace_angles_deg": [
+        74.24246978759766,
+        73.0498046875,
+        74.23149108886719
+      ]
+    },
+    "mistral-nemo-12b/q_proj/hi": {
+      "relative_frobenius": [
+        1.381352424621582,
+        1.3474844694137573,
+        1.3488969802856445
+      ],
+      "top32_subspace_angles_deg": [
+        76.28010559082031,
+        77.47613525390625,
+        73.92218780517578
+      ]
+    },
+    "mistral-nemo-12b/q_proj/sw": {
+      "relative_frobenius": [
+        1.394997477531433,
+        1.379684567451477,
+        1.3656588792800903
+      ],
+      "top32_subspace_angles_deg": [
+        67.85810852050781,
+        67.6994400024414,
+        65.32479095458984
+      ]
+    }
+  },
+  "equivalence_class": {
+    "llama-3.1-8b-ms": {
+      "dict_seed0_on_input_seed0": 0.8261507153511047,
+      "dict_seed0_on_input_seed1": 0.9866505265235901,
+      "dict_seed1_on_input_seed0": 0.9876345992088318,
+      "dict_seed1_on_input_seed1": 0.8253815770149231
+    },
+    "mistral-nemo-12b": {
+      "dict_seed0_on_input_seed0": 0.8228707313537598,
+      "dict_seed0_on_input_seed1": 0.9870267510414124,
+      "dict_seed1_on_input_seed0": 0.987680971622467,
+      "dict_seed1_on_input_seed1": 0.8133319020271301
+    }
+  },
+  "per_sample_support_jaccard": {
+    "llama-3.1-8b-ms/q_proj": {
+      "mean_per_sample_support_jaccard": 0.13875668706376218
+    },
+    "llama-3.1-8b-ms/gate_proj": {
+      "mean_per_sample_support_jaccard": 0.18473698113374445
+    },
+    "mistral-nemo-12b/q_proj": {
+      "mean_per_sample_support_jaccard": 0.13900337826390918
+    },
+    "mistral-nemo-12b/gate_proj": {
+      "mean_per_sample_support_jaccard": 0.1809121387787409
+    }
+  },
+  "spectrally_matched_control": {
+    "per_rep_angles": [
+      13.892658114211654,
+      26.97396720142848,
+      25.630224708112348
+    ],
+    "mean": 22.16561667458416,
+    "design": "5 planted atoms (2 shared + 3 specific) inside smooth-spectrum background (s_i=0.21/sqrt(i), no cutoff)"
+  }
+}

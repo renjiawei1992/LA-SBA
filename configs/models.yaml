@@ -1,0 +1,60 @@
+# Base models.
+# hf_id must be a valid Hugging Face identifier; access may require accepting a license.
+
+models:
+  - key: llama-3.1-8b
+    hf_id: meta-llama/Llama-3.1-8B
+    dtype: bfloat16
+    device_map: auto
+    chat_template: false
+    notes: "Primary model. Aligns with Gurgurov et al. for direct comparison."
+
+  - key: mistral-nemo-12b
+    hf_id: mistralai/Mistral-Nemo-Base-2407
+    dtype: bfloat16
+    device_map: auto
+    chat_template: false
+    notes: "Second model; different tokenizer and architecture."
+
+  - key: aya-expanse-8b
+    hf_id: CohereForAI/aya-expanse-8b
+    dtype: bfloat16
+    device_map: auto
+    chat_template: true
+    notes: "Strong multilingual coverage; verify license before use."
+
+  # Local stand-in for M0 pipeline smoke: Llama-3.1-8B is gated (HF token has not
+  # accepted the Meta license yet). Same target-module names (qwen2 arch).
+  - key: qwen2.5-7b-instruct
+    hf_id: Qwen/Qwen2.5-7B-Instruct
+    dtype: bfloat16
+    device_map: auto
+    notes: "M0 smoke stand-in (cached locally). Not a plan model."
+
+  # Llama-3.1-8B from ModelScope mirror (HF gated pending Meta approval).
+  # License accepted on HF by the owner; weights identical, provenance recorded.
+  - key: llama-3.1-8b-ms
+    hf_id: /home/ubuntu/models/models/LLM-Research--Meta-Llama-3.1-8B/snapshots/master
+    dtype: bfloat16
+    device_map: auto
+    notes: "ModelScope mirror (LLM-Research/Meta-Llama-3.1-8B). Primary plan model."
+
+  # P2 full-FT robustness model (ModelScope mirror; HF gated).
+  - key: llama-3.2-1b-ms
+    hf_id: /home/ubuntu/models/models/LLM-Research--Llama-3.2-1B/snapshots/master
+    dtype: bfloat16
+    device_map: auto
+    notes: "P2 full-finetuning deltas (robustness: does H1 failure persist without the LoRA bottleneck)?"
+
+# Optional small-model robustness check for full-finetuning deltas (P2).
+optional_small:
+  - key: llama-3.2-1b
+    hf_id: meta-llama/Llama-3.2-1B
+    dtype: bfloat16
+    device_map: auto
+
+  # ModelScope mirror (HF gated), used for the P2 full-FT robustness experiment.
+  - key: llama-3.2-1b-ms
+    hf_id: /home/ubuntu/models/models/LLM-Research--Llama-3.2-1B/snapshots/master
+    dtype: bfloat16
+    device_map: auto

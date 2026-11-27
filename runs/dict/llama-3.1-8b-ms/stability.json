@@ -1,0 +1,184 @@
+{
+  "down_proj": [
+    {
+      "seed_i": "seed0",
+      "seed_j": "seed1",
+      "mean_principal_angle": 80.51080322265625,
+      "max_principal_angle": 89.89340209960938,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    },
+    {
+      "seed_i": "seed0",
+      "seed_j": "seed2",
+      "mean_principal_angle": 80.39078521728516,
+      "max_principal_angle": 89.98343658447266,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    },
+    {
+      "seed_i": "seed1",
+      "seed_j": "seed2",
+      "mean_principal_angle": 79.89985656738281,
+      "max_principal_angle": 89.96786499023438,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    }
+  ],
+  "gate_proj": [
+    {
+      "seed_i": "seed0",
+      "seed_j": "seed1",
+      "mean_principal_angle": 76.2538833618164,
+      "max_principal_angle": 89.98617553710938,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    },
+    {
+      "seed_i": "seed0",
+      "seed_j": "seed2",
+      "mean_principal_angle": 76.280517578125,
+      "max_principal_angle": 89.98261260986328,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    },
+    {
+      "seed_i": "seed1",
+      "seed_j": "seed2",
+      "mean_principal_angle": 75.79890441894531,
+      "max_principal_angle": 89.99627685546875,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    }
+  ],
+  "k_proj": [
+    {
+      "seed_i": "seed0",
+      "seed_j": "seed1",
+      "mean_principal_angle": 79.58468627929688,
+      "max_principal_angle": 89.87876892089844,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    },
+    {
+      "seed_i": "seed0",
+      "seed_j": "seed2",
+      "mean_principal_angle": 79.65675354003906,
+      "max_principal_angle": 89.90702819824219,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    },
+    {
+      "seed_i": "seed1",
+      "seed_j": "seed2",
+      "mean_principal_angle": 79.5277099609375,
+      "max_principal_angle": 89.98374938964844,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    }
+  ],
+  "o_proj": [
+    {
+      "seed_i": "seed0",
+      "seed_j": "seed1",
+      "mean_principal_angle": 78.8270492553711,
+      "max_principal_angle": 89.94019317626953,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    },
+    {
+      "seed_i": "seed0",
+      "seed_j": "seed2",
+      "mean_principal_angle": 78.80864715576172,
+      "max_principal_angle": 89.93558502197266,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    },
+    {
+      "seed_i": "seed1",
+      "seed_j": "seed2",
+      "mean_principal_angle": 78.61831665039062,
+      "max_principal_angle": 89.97709655761719,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    }
+  ],
+  "q_proj": [
+    {
+      "seed_i": "seed0",
+      "seed_j": "seed1",
+      "mean_principal_angle": 79.99600219726562,
+      "max_principal_angle": 89.90892791748047,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    },
+    {
+      "seed_i": "seed0",
+      "seed_j": "seed2",
+      "mean_principal_angle": 79.93048095703125,
+      "max_principal_angle": 89.94208526611328,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    },
+    {
+      "seed_i": "seed1",
+      "seed_j": "seed2",
+      "mean_principal_angle": 79.95831298828125,
+      "max_principal_angle": 89.9482192993164,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    }
+  ],
+  "up_proj": [
+    {
+      "seed_i": "seed0",
+      "seed_j": "seed1",
+      "mean_principal_angle": 78.90426635742188,
+      "max_principal_angle": 89.90791320800781,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    },
+    {
+      "seed_i": "seed0",
+      "seed_j": "seed2",
+      "mean_principal_angle": 78.89229583740234,
+      "max_principal_angle": 89.8947525024414,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    },
+    {
+      "seed_i": "seed1",
+      "seed_j": "seed2",
+      "mean_principal_angle": 78.78558349609375,
+      "max_principal_angle": 89.94949340820312,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    }
+  ],
+  "v_proj": [
+    {
+      "seed_i": "seed0",
+      "seed_j": "seed1",
+      "mean_principal_angle": 78.84534454345703,
+      "max_principal_angle": 89.97530364990234,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    },
+    {
+      "seed_i": "seed0",
+      "seed_j": "seed2",
+      "mean_principal_angle": 78.76091003417969,
+      "max_principal_angle": 89.91320037841797,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    },
+    {
+      "seed_i": "seed1",
+      "seed_j": "seed2",
+      "mean_principal_angle": 78.62190246582031,
+      "max_principal_angle": 89.98775482177734,
+      "all_atom_jaccard": 1.0,
+      "shared_atom_jaccard": 1.0
+    }
+  ]
+}

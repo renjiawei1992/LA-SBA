@@ -1,0 +1,96 @@
+# LA-SBA P1 configuration — Mistral-Nemo-12B variant.
+# Same as p1.yaml except batch 2 x grad_accum 16: measured training peak with
+# grad checkpointing is 43.5 GB at batch 4 x 2048 (OOM on 47.4 GB usable);
+# batch 2 halves activation memory (~34 GB peak). Effective batch stays 32.
+project: LA-SBA
+phase: P1
+seed: [0, 1, 2]
+
+paths:
+  data_root: data
+  runs_dir: runs
+  cache_dir: .cache
+
+models_config: configs/models.yaml
+languages_config: configs/languages.yaml
+
+# ---------------------------------------------------------------------------
+# Step 1: per-language update generator
+# ---------------------------------------------------------------------------
+update:
+  method: lora
+  r: 32
+  alpha: 64
+  dropout: 0.05
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+  lr: 2.0e-4
+  weight_decay: 0.0
+  epochs: 3
+  max_seq_len: 2048
+  batch_size: 4                     # batch 4 is viable once ppl_before cache is
+  grad_accum: 8                     # flushed (probe: peak 43.5GB < 47.4 usable)
+  num_workers: 2                    # overlap tokenization with GPU work
+  gradient_checkpointing: true
+  warmup_ratio: 0.03
+  english_replay: 0.2          # mix 20% English tokens into every language run
+  max_tokens_per_language: 50_000_000
+  save_dtype: float32          # keep deltas in fp32 for decomposition stability
+
+# ---------------------------------------------------------------------------
+# Step 2: shared dictionary + per-language sparse codes
+# ---------------------------------------------------------------------------
+dict:
+  modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+  k: 128                       # dictionary size (P1 default)
+  sparsity: 0.90               # target coefficient sparsity
+  algorithm: fista             # fista | admm | ksvd
+  lambda: 0.1                  # L1 weight for sparse coding
+  max_iter: 200
+  tol: 1.0e-4
+  normalize_atoms: true
+  seeds: [0, 1, 2]
+  share_threshold: 2           # atom used by >= 2 languages -> shared
+  variants: [posthoc]          # posthoc | gradient | joint  (P1: posthoc)
+
+# ---------------------------------------------------------------------------
+# Step 3: LAPE profiling
+# ---------------------------------------------------------------------------
+lape:
+  calibration_samples_per_language: 2000
+  activation_threshold: 0.0    # neuron counted active if activation > threshold
+  layers: all                  # all | list[int]
+  batch_size: 8
+
+# ---------------------------------------------------------------------------
+# Step 4: evaluation
+# ---------------------------------------------------------------------------
+eval:
+  ppl_corpus: wikitext2
+  flores: flores200
+  downstream: [mmlu, hellaswag]
+  max_eval_samples: 1000
+  max_eval_chunks: 200         # cap PPL windows per eval (~400k tokens; 0 = whole file)
+  bootstrap: 1000
+  interference_metric: ppl     # ppl | flores_bleu | downstream_acc
+
+# ---------------------------------------------------------------------------
+# Logging
+# ---------------------------------------------------------------------------
+logging:
+  format: jsonl
+  dir: runs
+  write_every_n_steps: 50

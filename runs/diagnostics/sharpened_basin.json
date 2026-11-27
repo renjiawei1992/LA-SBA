@@ -1,0 +1,50 @@
+{
+  "interpolation_wd01_en": {
+    "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "ppls": [
+      11.169,
+      10.978,
+      10.844,
+      10.767,
+      10.744
+    ],
+    "barrier": 0.4248
+  },
+  "interpolation_plain_en": {
+    "barrier": 0.088,
+    "ppls": [
+      9.985,
+      9.92,
+      9.897,
+      9.916,
+      9.977
+    ]
+  },
+  "cross_seed_angles_en_2seeds": {
+    "plain_wd0": {
+      "q_proj": 72.52999877929688,
+      "k_proj": 69.83076477050781,
+      "v_proj": 74.95140075683594,
+      "o_proj": 77.78205871582031,
+      "gate_proj": 80.08360290527344,
+      "up_proj": 79.87771606445312,
+      "down_proj": 76.86084747314453
+    },
+    "sharp_wd01": {
+      "q_proj": 72.71257019042969,
+      "k_proj": 70.13579559326172,
+      "v_proj": 75.01496887207031,
+      "o_proj": 77.80970764160156,
+      "gate_proj": 80.02842712402344,
+      "up_proj": 79.87261199951172,
+      "down_proj": 76.86746215820312
+    }
+  },
+  "note": "sharpened basin (wd=0.1) raises barrier 5x but angle unchanged -> basin hypothesis rejected"
+}
