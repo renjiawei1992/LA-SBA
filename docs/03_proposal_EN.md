@@ -1,4 +1,4 @@
-# Research Proposal (Reviewer's Perspective)
+# Research Proposal
 
 > **Provenance.** This is an English translation of the original Chinese preregistration `docs/03_proposal.md` (dated 2026-11-11), whose integrity is anchored by SHA-256 (first 16 hex) `f9820ed6c5ee26fa`. The Chinese original is the authoritative, hash-verified version; this translation is provided for reviewer convenience and introduces no changes to content. Translated 2026-11-28.
 
@@ -105,7 +105,7 @@ Main conclusions use **A** (interpretable, reproducible); **B/C serve as robustn
 - All methods under **equal trainable parameters, equal GPU hours, equal data**;
 - Fixed seeds 3–5; main metrics and thresholds preregistered.
 
-### 4.3 Controls (reviewers read this column first)
+### 4.3 Controls
 
 | Control | Purpose | Must match |
 |---|---|---|
@@ -177,7 +177,7 @@ with a permutation test on $O_{ij}$.
 
 ---
 
-## 7. Preregistered Failure Signals (any trigger ⇒ stop/rewrite)
+## 7. Preregistered Failure Signals
 
 1. **At equal parameters, the shared dictionary does not outperform per-language independent dictionaries** → "sharing" has no independent value; it degenerates into reparameterization.
 2. **At equal parameters, LAPE masks do not outperform Fisher/random** → LAPE is not the key ingredient; drop it and run a pure dictionary analysis.
@@ -186,26 +186,9 @@ with a permutation test on $O_{ij}$.
 5. **Ablating shared atoms affects single languages no differently from specific atoms** → causal separation fails.
 6. **Shared initialization only accelerates convergence without improving final scores** → weak practical value; demoted to a "training trick."
 
-> These six must be written into the paper's "preregistration/analysis plan"; reviewers will use them to judge whether the story was written after the results.
 
----
 
-## 8. Eight Reviewer Questions and Responses
-
-| Reviewer question | This proposal's response |
-|---|---|
-| "Isn't this just PCA/SVD?" | SVD is a **baseline**; we use overcomplete dictionaries + sparse codes + causal ablations, and H1 tests identifiability with principal angles. If SVD does equally well, we report it honestly. |
-| "Isn't interference just script/family/data size?" | The mixed-effects model controls all three explicitly; we also reserve **same-family-different-script** and **same-script-different-family** language pairs as natural controls. |
-| "Subspace decomposition is unidentifiable (rotation invariance)?" | We use principal angles, support Jaccard, and cross-seed stability; we do not claim a "unique solution," only a "stable subspace." |
-| "How does this differ from Gurgurov 2025?" | They train a single language; this project tests whether "shared/specific is separable and predicts interference." If we also train, that is an application of H4, not the main contribution. |
-| "LAPE is off-the-shelf; why is it a contribution?" | LAPE serves only as a probe and an ablation item; the contributions are the decomposition framework and interference prediction. If H5 fails, we remove the LAPE narrative. |
-| "Only 8–10 languages; does it generalize?" | Six scripts and four families are covered; a held-out language serves H4; statistical power is reported at language-pair level. |
-| "Is the gain just more parameters?" | All controls are equal-parameter, equal-compute, equal-data; the main table reports parameter counts and GPU hours. |
-| "Is this a paper or a workshop?" | Two claims: H1–H2 mechanism, H3–H4 method. If only half holds, we submit to the matching venue without padding. |
-
----
-
-## 9. Contribution Statement (if all hypotheses hold)
+## 8. Contribution Statement (if all hypotheses hold)
 
 1. **Conceptual**: upgrades "language-shared/specific" from a neuron-level description to a **decomposable, intervenable subspace**.
 2. **Methodological**: an **analysis framework** of shared dictionary + language sparse codes (not a new PEFT), and a **diagnostic metric** that predicts interference from subspace overlap.
@@ -214,7 +197,7 @@ with a permutation test on $O_{ij}$.
 
 ---
 
-## 10. Resources and Timeline (rough)
+## 9. Resources and Timeline (rough)
 
 | Phase | Content | Budget |
 |---|---|---|
@@ -228,6 +211,6 @@ with a permutation test on $O_{ij}$.
 
 ---
 
-## 11. One Sentence for the Reviewer
+## 10. One Sentence
 
 > **We do not claim "yet another multilingual PEFT"; we claim and test that multilingual updates can be stably decomposed into shared/specific subspaces, and that subspace overlap predicts cross-lingual interference. If this holds, the shared dictionary is an analytic coordinate system for multilingual interference; if not, we deliver a clear negative result with explicit failure boundaries.**
